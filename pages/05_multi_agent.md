@@ -133,8 +133,8 @@ structured_finding = {
     "claim": "2025년 AI 시장 규모는 1조 달러를 초과할 전망",
     "evidence": "IDC 보고서에 따르면 AI 소프트웨어 시장이 전년 대비 45% 성장",
     "source": {
-        "url": "https://idc.com/report/2025",
-        "document_name": "IDC AI Market Report 2025",
+        "url": "https://example.com/reports/ai-market-2025",
+        "document_name": "예시 리서치 보고서 2025",
         "page": 12,
         "publication_date": "2025-01-15"
     },
