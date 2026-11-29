@@ -1,5 +1,3 @@
-## 08. Model Context Protocol (MCP)
-
 > 📅 2026년 04월 05일 기준  
 > 🎯 Domain 2 핵심 — MCP 설정과 리소스 설계
 
