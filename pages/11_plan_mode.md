@@ -1,4 +1,4 @@
-# Chapter 11: Plan Mode와 개발 워크플로우
+## 11. Plan Mode와 개발 워크플로우
 
 > 📅 2026년 04월 05일 기준  
 > 🎯 Domain 3 — 언제 Plan Mode를 사용하는가?

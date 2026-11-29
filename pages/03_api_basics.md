@@ -1,4 +1,4 @@
-# Chapter 03: Claude API 첫걸음
+## 03. Claude API 첫걸음
 
 > 📅 2026년 04월 05일 기준  
 > 💻 실습 중심 챕터

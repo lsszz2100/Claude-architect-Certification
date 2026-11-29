@@ -1,4 +1,4 @@
-# 15.3 Progressive Summarization 주의점
+## 15.3 Progressive Summarization 주의점
 
 > 📅 2026년 04월 05일 기준
 

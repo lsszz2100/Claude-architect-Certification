@@ -1,4 +1,4 @@
-# 11.1 Plan Mode vs Direct Execution
+## 11.1 Plan Mode vs Direct Execution
 
 > 📅 2026년 04월 05일 기준  
 > ⭐ 시험 빈출 — 판단 기준 암기

@@ -1,4 +1,4 @@
-# 01.2 Large Language Model이란?
+## 01.2 Large Language Model이란?
 
 > 📅 2026년 04월 05일 기준
 

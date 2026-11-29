@@ -1,4 +1,4 @@
-# Chapter 09: Claude Code 실전
+## 09. Claude Code 실전 활용
 
 > 📅 2026년 04월 05일 기준  
 > 🎯 Domain 3: 20% — CLAUDE.md 계층이 핵심

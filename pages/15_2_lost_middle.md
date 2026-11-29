@@ -1,4 +1,4 @@
-# 15.2 Lost-in-the-Middle 효과
+## 15.2 Lost-in-the-Middle 효과
 
 > 📅 2026년 04월 05일 기준  
 > ⭐ 시험 핵심 개념

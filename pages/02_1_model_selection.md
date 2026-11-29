@@ -1,4 +1,4 @@
-# 02.1 Opus, Sonnet, Haiku — 언제 무엇을 쓸까?
+## 02.1 Opus, Sonnet, Haiku — 언제 무엇을 쓸까?
 
 > 📅 2026년 04월 05일 기준
 

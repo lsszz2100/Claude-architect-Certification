@@ -1,4 +1,4 @@
-# 06.2 Agent SDK Hooks
+## 06.2 Agent SDK Hooks
 
 > 📅 2026년 04월 05일 기준  
 > ⭐ 시험 빈출 주제
