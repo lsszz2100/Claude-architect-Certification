@@ -16,6 +16,12 @@
 
 Claude는 툴 설명(description)을 기반으로 어떤 툴을 언제 사용할지 결정합니다.
 
+공식 문서도 툴 사용을 “클라이언트에서 실행하는 도구”와 “Anthropic 측에서 실행하는 서버 도구”로 나누고, 각 경우에 응답 형태와 처리 방식이 어떻게 달라지는지 그림과 함께 설명합니다.
+
+![Anthropic 문서의 Tool use 개요](../assets/ss-03-tool-use.png)
+
+*`tools` 배열과 `stop_reason: "tool_use"`, `tool_result` 블록이 오가는 흐름이 예제 코드와 함께 나옵니다.*
+
 나쁜 툴 설명의 결과:
 ```
 툴 A: description = "고객 정보를 가져옵니다"

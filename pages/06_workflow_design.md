@@ -80,6 +80,12 @@ class RefundWorkflow:
 
 훅(Hook)은 툴 호출 전후에 자동으로 실행되는 인터셉터입니다.
 
+Agent SDK는 Claude Code의 에이전트 루프·툴·권한·세션을 라이브러리로 꺼내 쓰는 통로이므로, 시험에서 말하는 “프로그래밍적 강제”가 실제로 구현되는 지점도 여기입니다.
+
+![Claude Agent SDK 개요와 다른 도구와의 비교](../assets/ss-02-agent-sdk.png)
+
+*Agent SDK, Claude Code CLI, Managed Agents를 “누가 에이전트를 실행하느냐”로 구분한 표가 함께 나옵니다.*
+
 ```
 툴 호출 요청
     ↓
