@@ -34,7 +34,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 | 항목 | 내용 |
 |------|------|
 | 자격증명 | Claude Certified Architect – Foundations |
-| 문제 형식 | 4지선다 객관식 (오답 감점 없음) |
+| 문제 형식 | 객관식 + 복수 선택 (문항마다 몇 개를 고르는지 표시, 오답 감점 없음) |
 | 합격 점수 | 720 / 1000 (scaled score) |
 | 응시료 | 125달러 (파트너 등급별 최대 50% 할인) |
 | 유효 기간 | 12개월 |
@@ -57,7 +57,8 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 | Part 6 | Domain 5: Context Management (15%) | Chapter 15~16 |
 | Part 7 | 실전 시나리오 | Chapter 17~22 |
 | Part 8 | 실전 문제 풀이 | Chapter 23~26 |
-| Part 9 | 시험 전략과 마무리 | Chapter 27~31 |
+| Part 9 | 시험 전략과 마무리 | Chapter 27~31, 마치며 |
+| Part 10 | 2026년 11월 업데이트 — 시험 정보·등록 절차·출제 포인트 | Chapter 33~38 |
 | 부록 | 용어사전, 치트시트, 코드 모음 | A~D |
 
 전체 목차는 [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)를 참고하세요.
@@ -75,4 +76,4 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 
 ---
 
-*이 책은 Claude Certified Architect – Foundations Exam Guide v0.1 (Feb 10, 2025)을 기반으로 작성되었습니다.*
+*이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33~38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.*
