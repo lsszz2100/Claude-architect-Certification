@@ -36,8 +36,12 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 | 자격증명 | Claude Certified Architect – Foundations |
 | 문제 형식 | 4지선다 객관식 (오답 감점 없음) |
 | 합격 점수 | 720 / 1000 (scaled score) |
+| 응시료 | 125달러 (파트너 등급별 최대 50% 할인) |
+| 유효 기간 | 12개월 |
+| 응시 자격 | Claude Partner Network 소속 조직 구성원 (회사 도메인 이메일 필요) |
+| 문항 수·시간 | 60문항 / 120분 (총 좌석 시간 약 135분) |
 | 시나리오 수 | 6개 중 4개 랜덤 출제 |
-| 응시 등록 | [응시 신청 페이지](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) |
+| 응시 등록 | [Anthropic Partner Academy CCAR-F 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) (Claude Partner Network 소속·회사 이메일 필요) |
 
 ---
 
