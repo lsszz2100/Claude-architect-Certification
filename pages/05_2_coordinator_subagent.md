@@ -21,7 +21,7 @@
 ## 핵심: 컨텍스트 자동 상속 없음
 
 ```python
-# ❌ 틀린 가정
+# 틀린 가정
 coordinator_context = {
     "client": "삼성전자",
     "deadline": "2024-12-31",
@@ -32,7 +32,7 @@ coordinator_context = {
 subagent = spawn_subagent("시장 분석 수행")
 # subagent는 client, deadline, budget을 모름
 
-# ✅ 올바른 방법: 명시적 전달
+# 올바른 방법: 명시적 전달
 subagent = spawn_subagent(f"""
 클라이언트: {coordinator_context['client']}
 마감: {coordinator_context['deadline']}

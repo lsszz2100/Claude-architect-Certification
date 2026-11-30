@@ -6,7 +6,7 @@
 ### 즉시 에스컬레이션해야 하는 경우
 
 ```
-✅ 에스컬레이션:
+- 에스컬레이션:
 1. 고객이 명시적으로 요청:
    "사람과 통화하고 싶어요"
    "상담원 연결해 주세요"
@@ -24,7 +24,7 @@
 ### 에스컬레이션하면 안 되는 경우
 
 ```
-❌ 에스컬레이션 금지:
+- 에스컬레이션 금지:
 - 고객이 화났을 때 (감정 기반)
 - 에이전트 자신감이 낮을 때
 - 단순히 복잡해 보일 때
@@ -34,13 +34,13 @@
 ## 잘못된 에스컬레이션 설계
 
 ```python
-# ❌ 감정 기반 에스컬레이션
+# 감정 기반 에스컬레이션
 def should_escalate(message: str) -> bool:
     negative_words = ["화났", "불만", "실망", "짜증"]
     if any(word in message for word in negative_words):
         return True  # ← 이것이 잘못됨
 
-# ❌ 자신감 기반
+# 자신감 기반
 if confidence_score < 0.6:
     escalate()  # ← 이것도 잘못됨
 ```
@@ -48,7 +48,7 @@ if confidence_score < 0.6:
 ## 올바른 에스컬레이션 설계
 
 ```python
-# ✅ 명시적 기준 기반
+# 명시적 기준 기반
 ESCALATION_TRIGGERS = [
     "사람 연결",
     "상담원",

@@ -29,7 +29,7 @@ Claude는 툴 설명(description)을 기반으로 어떤 툴을 언제 사용할
 ### 좋은 툴 설명 작성법
 
 ```python
-# ❌ 나쁜 툴 설명
+# 나쁜 툴 설명
 tools = [
     {
         "name": "get_customer",
@@ -37,13 +37,13 @@ tools = [
         "input_schema": {...}
     },
     {
-        "name": "lookup_order", 
+        "name": "lookup_order",
         "description": "주문 정보를 가져옵니다",  # 비슷한 설명
         "input_schema": {...}
     }
 ]
 
-# ✅ 좋은 툴 설명
+# 좋은 툴 설명
 tools = [
     {
         "name": "get_customer",
@@ -51,7 +51,7 @@ tools = [
         
         사용 시점: 고객 신원 확인, 계정 상태 조회, 개인정보 확인 시
         
-        입력 형식: 
+        입력 형식:
         - email: 고객 이메일 주소 (예: user@example.com)
         - phone: 국제 형식 전화번호 (예: +82-10-1234-5678)
         
@@ -96,7 +96,7 @@ tools = [
 ### 제네릭 툴 분리 원칙
 
 ```python
-# ❌ 나쁜 예: 너무 제네릭한 툴
+# 나쁜 예: 너무 제네릭한 툴
 tools = [
     {
         "name": "analyze_document",
@@ -105,7 +105,7 @@ tools = [
     }
 ]
 
-# ✅ 좋은 예: 명확한 목적별 분리
+# 좋은 예: 명확한 목적별 분리
 tools = [
     {
         "name": "extract_data_points",
@@ -200,7 +200,7 @@ def process_refund(customer_id: str, amount: float, reason: str):
 ### 빈 결과 vs 액세스 실패 구분
 
 ```python
-# ❌ 잘못된 예: 빈 결과와 오류를 같이 처리
+# 잘못된 예: 빈 결과와 오류를 같이 처리
 def search_orders(customer_id: str):
     try:
         orders = db.query(customer_id)
@@ -208,7 +208,7 @@ def search_orders(customer_id: str):
     except Exception:
         return []  # 오류도 빈 리스트로 반환 → 구분 불가!
 
-# ✅ 올바른 예: 명확히 구분
+# 올바른 예: 명확히 구분
 def search_orders(customer_id: str):
     try:
         orders = db.query(customer_id)

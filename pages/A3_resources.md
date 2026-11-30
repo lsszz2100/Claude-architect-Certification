@@ -7,8 +7,8 @@
 
 ### 시험 관련
 
-- 시험 등록: https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
-- 공식 강의 (13개 무료): https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
+- 시험 등록: [skilljar.com](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request)
+- 공식 강의 (13개 무료): [skilljar.com](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request)
 - 연습 문제: http://claudecertifications.com
 
 ### 개발 문서
@@ -19,7 +19,7 @@
 
 ### 실습 코드
 
-- Anthropic Cookbook: https://github.com/anthropics/anthropic-cookbook
+- Anthropic Cookbook: [github.com](https://github.com/anthropics/anthropic-cookbook)
   - 에이전트 패턴
   - MCP 예제
   - 프롬프트 엔지니어링 가이드
@@ -100,7 +100,7 @@ export ANTHROPIC_API_KEY="sk-ant-..."
 ## 커뮤니티 및 지원
 
 - Anthropic 공식 Discord: 개발자 커뮤니티
-- GitHub Issues: https://github.com/anthropics/claude-code/issues
+- GitHub Issues: [github.com](https://github.com/anthropics/claude-code/issues)
 - Stack Overflow: claude-api 태그
 
 > 관련: [부록 D: 실습 코드 모음](A4_code_examples.md)

@@ -20,15 +20,15 @@
 
 ```
 비차단 워크플로우 (Batch API 적합):
-✅ 야간 기술 부채 보고서
-✅ 주간 코드 품질 분석
-✅ 대량 문서 분류 (하룻밤)
-✅ 레거시 코드 분석
+- 야간 기술 부채 보고서
+- 주간 코드 품질 분석
+- 대량 문서 분류 (하룻밤)
+- 레거시 코드 분석
 
 차단 워크플로우 (실시간 API 필수):
-❌ 머지 전 코드 리뷰 (개발자가 대기 중)
-❌ 고객 응답 (실시간 필요)
-❌ CI/CD 게이트 (파이프라인 차단)
+- 머지 전 코드 리뷰 (개발자가 대기 중)
+- 고객 응답 (실시간 필요)
+- CI/CD 게이트 (파이프라인 차단)
 ```
 
 ### Batch API 구현
@@ -111,7 +111,7 @@ print(f"배치 제출 주기: {interval}시간")  # → 6시간
 ### 자기 리뷰의 한계
 
 ```python
-# ❌ 잘못된 방법: 생성한 세션에서 바로 리뷰
+# 잘못된 방법: 생성한 세션에서 바로 리뷰
 generated_code = generate_code(requirements)  # 세션 A
 review = review_code(generated_code)  # 같은 세션 A → 편향!
 
@@ -119,7 +119,7 @@ review = review_code(generated_code)  # 같은 세션 A → 편향!
 # → 자신의 결정에 의문을 갖지 않음
 # → 미묘한 버그를 놓칠 가능성 높음
 
-# ✅ 올바른 방법: 독립 인스턴스로 리뷰
+# 올바른 방법: 독립 인스턴스로 리뷰
 generated_code = generate_code(requirements)  # 세션 A
 # 새 Claude 인스턴스 (이전 맥락 없음)
 review = independent_review(generated_code)  # 세션 B → 더 객관적!

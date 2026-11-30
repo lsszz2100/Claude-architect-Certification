@@ -56,11 +56,11 @@
 > 서브에이전트는 코디네이터의 컨텍스트를 자동으로 상속받지 않습니다!
 
 ```python
-# ❌ 잘못된 이해: 서브에이전트가 자동으로 이전 내용 알 것이라 가정
+# 잘못된 이해: 서브에이전트가 자동으로 이전 내용 알 것이라 가정
 subagent_task = "방금 분석한 내용을 바탕으로 요약해줘"
 # 서브에이전트는 '방금 분석한 내용'이 무엇인지 모름!
 
-# ✅ 올바른 방법: 컨텍스트를 명시적으로 전달
+# 올바른 방법: 컨텍스트를 명시적으로 전달
 web_search_results = "구글 주가: $150, 매출 성장: 15%..."
 document_analysis = "Q1 보고서: 영업이익 20% 증가..."
 
@@ -119,7 +119,7 @@ def run_research_pipeline(topic: str):
 ### 메타데이터와 콘텐츠 분리
 
 ```python
-# ✅ 좋은 구조화: 콘텐츠와 메타데이터 분리
+# 좋은 구조화: 콘텐츠와 메타데이터 분리
 structured_finding = {
     "claim": "2025년 AI 시장 규모는 1조 달러를 초과할 전망",
     "evidence": "IDC 보고서에 따르면 AI 소프트웨어 시장이 전년 대비 45% 성장",
@@ -150,11 +150,11 @@ coordinator_tools = [
 ### 병렬 실행 구현
 
 ```python
-# ✅ 올바른 병렬 실행: 한 번의 코디네이터 응답에서 여러 Task 호출
+# 올바른 병렬 실행: 한 번의 코디네이터 응답에서 여러 Task 호출
 # 코디네이터 프롬프트에서:
 coordinator_system = """
-당신은 연구 코디네이터입니다. 
-복잡한 연구 주제를 받으면 여러 서브에이전트를 동시에 실행하여 
+당신은 연구 코디네이터입니다.
+복잡한 연구 주제를 받으면 여러 서브에이전트를 동시에 실행하여
 빠르게 결과를 수집합니다.
 
 사용 가능한 서브에이전트:
@@ -200,7 +200,7 @@ coordinator_prompt = """
 ### 좁은 태스크 분해의 위험
 
 ```python
-# ❌ 잘못된 태스크 분해 (너무 좁음)
+# 잘못된 태스크 분해 (너무 좁음)
 subtasks = [
     "AI in digital art creation",  # visual arts만!
     "AI in graphic design",         # 음악, 영화 누락
@@ -208,7 +208,7 @@ subtasks = [
 ]
 # → 연구 범위가 편향됨 (시나리오 7번 문제 패턴)
 
-# ✅ 올바른 태스크 분해 (포괄적)
+# 올바른 태스크 분해 (포괄적)
 subtasks = [
     "AI in visual arts (painting, photography, graphic design)",
     "AI in music composition and production",

@@ -18,7 +18,7 @@
 
 ARIA 비서 시나리오:
 ```
-사용자: "이번 주 모든 고객 불만 이메일을 분석하고 
+사용자: "이번 주 모든 고객 불만 이메일을 분석하고
          카테고리별로 정리해서 대응 방안까지 제시해줘"
 
 에이전트 처리 과정:
@@ -95,7 +95,7 @@ def run_agent(tools, system_prompt, user_message):
             messages=messages
         )
         
-        # ✅ 올바른 종료 조건: stop_reason으로 판단
+        # 올바른 종료 조건: stop_reason으로 판단
         if response.stop_reason == "end_turn":
             # 텍스트 응답 추출
             for block in response.content:
@@ -147,19 +147,19 @@ def execute_tool(tool_name: str, tool_input: dict):
 ### 자주 틀리는 안티패턴
 
 ```python
-# ❌ 잘못된 방법 1: 텍스트 내용으로 루프 종료 판단
+# 잘못된 방법 1: 텍스트 내용으로 루프 종료 판단
 if "TASK COMPLETE" in response.content[0].text:  # 위험!
     break
 
-# ❌ 잘못된 방법 2: 고정 횟수로만 제한
+# 잘못된 방법 2: 고정 횟수로만 제한
 for i in range(10):  # stop_reason 무시
     ...
 
-# ❌ 잘못된 방법 3: 텍스트 응답 존재로 완료 판단
+# 잘못된 방법 3: 텍스트 응답 존재로 완료 판단
 if response.content[0].type == "text":  # tool_use와 text가 함께 올 수 있음
     break
 
-# ✅ 올바른 방법: stop_reason으로만 판단
+# 올바른 방법: stop_reason으로만 판단
 if response.stop_reason == "end_turn":
     break
 ```

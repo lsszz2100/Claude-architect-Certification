@@ -103,7 +103,7 @@ effective_date: "2026년 3월 1일" is not of type "YYYY-MM-DD"
 
 ### 참고한 공식 문서
 
-- Anthropic — Prompting best practices: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
-- Anthropic — Prompt engineering overview: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
-- Anthropic — Define success criteria and build evaluations: https://platform.claude.com/docs/en/test-and-evaluate/develop-tests
-- Anthropic Partner Academy — CCAR-F 인증 페이지: https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
+- Anthropic — Prompting best practices: [platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Anthropic — Prompt engineering overview: [platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
+- Anthropic — Define success criteria and build evaluations: [platform.claude.com](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)
+- Anthropic Partner Academy — CCAR-F 인증 페이지: [skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)

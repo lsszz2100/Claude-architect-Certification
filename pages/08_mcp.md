@@ -96,10 +96,10 @@ Claude ─── 직접 API ──→ Slack   Claude ─── MCP ──→ Sla
 > 리소스 = 탐색적 툴 호출 감소
 
 ```python
-# ❌ 비효율적: 에이전트가 일일이 탐색해야 함
+# 비효율적: 에이전트가 일일이 탐색해야 함
 # "어떤 이슈가 있지? → Jira 검색 → 또 검색 → 또 검색..."
 
-# ✅ 효율적: 리소스로 카탈로그 제공
+# 효율적: 리소스로 카탈로그 제공
 # MCP 서버가 이슈 요약 리소스를 제공:
 
 class JiraMCPServer:
@@ -129,10 +129,10 @@ class JiraMCPServer:
 # 1. 표준 도구 (Jira, GitHub, Slack 등) → 커뮤니티 MCP 사용
 # 2. 사내 특화 시스템 → 커스텀 MCP 개발
 
-# ✅ Jira는 커뮤니티 MCP 사용
+# Jira는 커뮤니티 MCP 사용
 # @modelcontextprotocol/server-jira 사용
 
-# ✅ 사내 CRM은 커스텀 개발
+# 사내 CRM은 커스텀 개발
 # ./crm_mcp_server.py 직접 작성
 ```
 
@@ -154,19 +154,19 @@ class JiraMCPServer:
 ### 실전 선택 예시
 
 ```python
-# 🔍 함수 사용처 찾기 → Grep
+# 함수 사용처 찾기 → Grep
 grep_result = grep(pattern="def process_payment", path="./src")
 # → 파일 내용 검색
 
-# 📁 테스트 파일 모두 찾기 → Glob
+# 테스트 파일 모두 찾기 → Glob
 test_files = glob(pattern="**/*.test.tsx")
 # → 파일 경로 패턴 검색
 
-# 📖 파일 내용 분석 → Read
+# 파일 내용 분석 → Read
 content = read(path="./src/payment/processor.py")
 # → 전체 파일 읽기
 
-# ✏️ 특정 함수 수정 → Edit
+# 특정 함수 수정 → Edit
 edit(
     path="./src/payment/processor.py",
     old_string="def process_payment(amount):",
@@ -178,13 +178,13 @@ edit(
 ### 코드베이스 탐색 전략
 
 ```
-✅ 효율적인 탐색 순서:
+- 효율적인 탐색 순서:
 1. Grep으로 진입점 찾기 (예: "class PaymentProcessor")
 2. Read로 해당 파일 읽어 임포트 추적
 3. Glob으로 관련 파일 패턴 찾기
 4. Read로 관련 파일들 순차 분석
 
-❌ 비효율적: 처음부터 모든 파일 읽기
+- 비효율적: 처음부터 모든 파일 읽기
 ```
 
 ## 챕터 요약

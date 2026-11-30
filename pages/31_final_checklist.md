@@ -81,7 +81,7 @@
 ### 응시 전 준비 (2시간 전)
 
 - [ ] 치트시트 마지막으로 훑어보기
-- [ ] 등록 확인: https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
+- [ ] 등록 확인: [skilljar.com](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request)
 - [ ] 응시 환경 확인 (인터넷, 조용한 공간)
 
 ### 문제 풀이 전략
@@ -117,7 +117,7 @@
 - 단순하고 직접적인 해결책
 - 근본 원인을 직접 해결
 - 결정론적 보장 (확률적 준수 < 프로그래밍적 강제)
-- 적절한 복잡도 (과도한 엔지니어링 ❌)
+- 적절한 복잡도 (과도한 엔지니어링 X)
 ```
 
 > 당신은 이 책을 통해 충분히 준비했습니다. 시험에서 실력을 발휘하세요!

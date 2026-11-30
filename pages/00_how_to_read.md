@@ -70,7 +70,7 @@ Claude Certified Architect – Foundations 시험에 관한 기본 정보입니�
 
 - Claude Certified Architect – Foundations Exam Guide (v0.1, 2025.02.10)
 - Anthropic 공식 문서: https://docs.anthropic.com
-- Claude Cookbook: https://github.com/anthropics/anthropic-cookbook
+- Claude Cookbook: [github.com](https://github.com/anthropics/anthropic-cookbook)
 - MCP 공식 문서: https://modelcontextprotocol.io
 - Claude Certifications: https://claudecertifications.com
 

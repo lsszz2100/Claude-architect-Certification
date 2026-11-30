@@ -31,11 +31,11 @@ data = response.content[0].input
 ## `tool_use`가 보장하는 것
 
 ```
-✅ JSON 구문 오류 없음
-✅ 스키마에 정의된 필드 존재
-✅ 필드 타입 (string, number, boolean, null 등)
+- JSON 구문 오류 없음
+- 스키마에 정의된 필드 존재
+- 필드 타입 (string, number, boolean, null 등)
 
-❌ 보장 안 함:
+- 보장 안 함:
 - 값이 실제로 정확한가 (의미적 정확성)
 - 숫자 합산이 맞는가
 - 날짜가 실제로 유효한가

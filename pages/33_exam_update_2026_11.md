@@ -67,7 +67,7 @@ Part 7(17~22장)의 시나리오 설명과 그대로 맞습니다. 달라진 것
 
 ### 참고한 공식 문서
 
-- Anthropic Partner Academy — Claude Certified Architect Foundations 인증 페이지: https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
-- Anthropic Partner Academy — FAQ (자격·형식·준비): https://anthropic-partners.skilljar.com/page/faq-certifications
-- CCAR-F Exam Guide Changes: Before and After (2026-11-17): https://www.velza.com/blog/ccar-f-exam-guide-changes/
-- Claude Certified Architect Foundations: format, fees and how to register (2026): https://www.exambyexam.com/exams/claude-certified-architect-foundations/
+- Anthropic Partner Academy — Claude Certified Architect Foundations 인증 페이지: [skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)
+- Anthropic Partner Academy — FAQ (자격·형식·준비): [skilljar.com](https://anthropic-partners.skilljar.com/page/faq-certifications)
+- CCAR-F Exam Guide Changes: Before and After (2026-11-17): [velza.com](https://www.velza.com/blog/ccar-f-exam-guide-changes/)
+- Claude Certified Architect Foundations: format, fees and how to register (2026): [exambyexam.com](https://www.exambyexam.com/exams/claude-certified-architect-foundations/)

@@ -10,14 +10,14 @@
 ### 왜 `tool_use`로 구조화 출력을?
 
 ```python
-# ❌ 방법 1: 텍스트 응답에서 JSON 파싱 (신뢰할 수 없음)
+# 방법 1: 텍스트 응답에서 JSON 파싱 (신뢰할 수 없음)
 response = "다음 JSON으로 추출했습니다:\n```json\n{...}\n```"
 # → 마크다운, 앞뒤 텍스트, 잘못된 JSON 등으로 파싱 실패 가능
 
-# ❌ 방법 2: "JSON으로만 응답해줘" 프롬프트
+# 방법 2: "JSON으로만 응답해줘" 프롬프트
 # → 때로는 설명 텍스트가 앞에 붙어 파싱 실패
 
-# ✅ 방법 3: tool_use (가장 신뢰할 수 있음)
+# 방법 3: tool_use (가장 신뢰할 수 있음)
 # → Claude가 반드시 스키마를 따르는 구조화된 객체로 응답
 # → JSON 구문 오류 자동 제거
 ```
@@ -98,11 +98,11 @@ def extract_invoice(invoice_text: str) -> dict:
 ### 1. Nullable 필드 활용
 
 ```python
-# ❌ 잘못된 설계: 항상 존재해야 하는 required 필드
+# 잘못된 설계: 항상 존재해야 하는 required 필드
 "required": ["invoice_number", "due_date"]  # due_date가 없는 송장도 있음!
 # → Claude가 due_date를 만들어낼 수 있음 (환각)
 
-# ✅ 올바른 설계: 없을 수 있는 필드는 nullable
+# 올바른 설계: 없을 수 있는 필드는 nullable
 "properties": {
     "due_date": {
         "type": ["string", "null"],  # null 허용
@@ -215,11 +215,11 @@ def extract_with_retry(invoice_text: str, max_retries: int = 2) -> dict:
 def is_retry_useful(error: str, document: str) -> bool:
     """재시도가 도움이 될지 판단"""
     
-    # ✅ 재시도로 해결 가능: 형식 불일치
+    # 재시도로 해결 가능: 형식 불일치
     if "형식이 올바르지 않습니다" in error:
         return True
     
-    # ❌ 재시도로 해결 불가: 정보 자체가 없음
+    # 재시도로 해결 불가: 정보 자체가 없음
     if "원본 문서에 정보가 없습니다" in error:
         return False  # 외부 문서를 제공하지 않는 한 재시도 무의미
     

@@ -14,7 +14,7 @@
 ### 문제: 너무 많은 툴
 
 ```
-❌ 잘못된 설계: 모든 기능을 하나의 에이전트에
+- 잘못된 설계: 모든 기능을 하나의 에이전트에
 tools = [
     "search_code", "read_file", "write_file", "run_tests",
     "check_ci", "post_comment", "assign_reviewer", "create_pr",
@@ -26,7 +26,7 @@ tools = [
 ```
 
 ```
-✅ 올바른 설계: 전문화된 에이전트로 분리
+- 올바른 설계: 전문화된 에이전트로 분리
 코드 리뷰 에이전트: 4-5개 툴
   - read_file, search_code, lint_code, post_comment, check_coverage
 

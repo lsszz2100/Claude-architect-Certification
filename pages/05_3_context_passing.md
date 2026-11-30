@@ -78,7 +78,7 @@ def create_context_summary(full_context: dict) -> str:
 실수: "글로벌 변수로 공유하면 되지"
 결과: 경쟁 조건, 테스트 어려움
 
-✅ 올바른 방법: 모든 필요 정보를 Task 호출 시 명시적으로 전달
+- 올바른 방법: 모든 필요 정보를 Task 호출 시 명시적으로 전달
 ```
 
 > 다음: [05.4 병렬 서브에이전트 실행](05_4_parallel_execution.md)

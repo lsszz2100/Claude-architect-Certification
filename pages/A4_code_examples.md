@@ -24,7 +24,7 @@ def run_agent(user_message: str, tools: list) -> str:
             messages=messages
         )
         
-        if response.stop_reason == "end_turn":  # ✅ 올바른 종료
+        if response.stop_reason == "end_turn":  # 올바른 종료
             for block in response.content:
                 if hasattr(block, "text"):
                     return block.text
@@ -248,12 +248,12 @@ JSON으로 응답하세요:
 PASSED=$(echo "$RESULT" | jq '.passed')
 
 if [ "$PASSED" = "false" ]; then
-    echo "❌ 코드 리뷰 실패"
+    echo "코드 리뷰 실패"
     echo "$RESULT" | jq '.issues[]'
     exit 1
 fi
 
-echo "✅ 코드 리뷰 통과"
+echo "코드 리뷰 통과"
 ```
 
 > 이 책의 처음으로: [이 책을 읽는 방법](00_how_to_read.md)

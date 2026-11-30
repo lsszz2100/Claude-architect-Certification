@@ -41,7 +41,7 @@ D) 요약 후 자동으로 원본 대화와 비교하는 검증 레이어 추가
 - 날짜 및 기한 (예: 2024-03-15)
 - 고객의 명시적 요청사항
 
-❌ "여러 주문" → ✅ "주문 #12345 ($45.00), #67890 ($120.00)"
+- "여러 주문" → O "주문 #12345 ($45.00), #67890 ($120.00)"
 ```
 
 핵심 개념: 요약 지시문에 보존할 데이터 유형을 명시적으로 지정하라. 수치는 절대 일반화하지 않는다.
@@ -81,7 +81,7 @@ while True:
     response = client.messages.create(...)
     
     if response.stop_reason == "end_turn":
-        break      # ✅ 모델이 완료 신호
+        break      # 모델이 완료 신호
     elif response.stop_reason == "tool_use":
         # 툴 실행 후 계속
         execute_tools(response)

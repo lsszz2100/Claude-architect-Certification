@@ -75,12 +75,12 @@ Anthropic은 Constitutional AI(헌법적 AI) 라는 접근법을 사용합니다
 ### Claude가 프로덕션에 강한 이유
 
 ```
-✅ 낮은 환각률
-✅ 긴 문서에서도 정확성 유지
-✅ Jailbreak 저항성
-✅ 엔터프라이즈급 보안 (SOC II Type 2, HIPAA)
-✅ AWS, GCP, Azure 모두 지원
-✅ 저작권 보호
+- 낮은 환각률
+- 긴 문서에서도 정확성 유지
+- Jailbreak 저항성
+- 엔터프라이즈급 보안 (SOC II Type 2, HIPAA)
+- AWS, GCP, Azure 모두 지원
+- 저작권 보호
 ```
 
 ## 챕터 요약

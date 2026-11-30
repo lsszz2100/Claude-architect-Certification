@@ -39,7 +39,7 @@ def run_agent(user_message: str, tools: list) -> str:
             messages=messages
         )
         
-        # ✅ 올바른 종료 조건
+        # 올바른 종료 조건
         if response.stop_reason == "end_turn":
             # 텍스트 응답 추출
             for block in response.content:
@@ -98,7 +98,7 @@ def run_agent_safe(user_message: str, tools: list, max_iterations: int = 50):
         # 툴 처리...
     
     if iteration >= max_iterations:
-        print(f"⚠️ 최대 반복 횟수({max_iterations}) 도달")
+        print(f"최대 반복 횟수({max_iterations}) 도달")
 ```
 
 > 다음: [04.3 stop_reason 이해하기](04_3_stop_reason.md)

@@ -14,7 +14,7 @@
 
 ```python
 if response.stop_reason == "end_turn":
-    # ✅ 정상 완료 — 루프 종료
+    # 정상 완료 — 루프 종료
     return extract_text(response)
 
 elif response.stop_reason == "tool_use":
@@ -38,15 +38,15 @@ elif response.stop_reason == "stop_sequence":
 ## 절대 하면 안 되는 패턴
 
 ```python
-# ❌ 텍스트로 종료 판단
+# 텍스트로 종료 판단
 if "DONE" in response.content[0].text:
     break
 
-# ❌ "TASK COMPLETE" 찾기
+# "TASK COMPLETE" 찾기
 if "완료" in response_text:
     break
 
-# ❌ 고정 횟수만으로 종료 (안전망으로는 OK)
+# 고정 횟수만으로 종료 (안전망으로는 OK)
 for i in range(10):  # ← 단독으로 사용 금지
     ...
 ```
@@ -59,10 +59,10 @@ for i in range(10):  # ← 단독으로 사용 금지
 ## 시험 핵심 정리
 
 ```
-✅ "end_turn" = 루프 종료 (정상 완료)
-✅ "tool_use" = 툴 실행 후 계속
-❌ 텍스트로 종료 판단 금지
-❌ 고정 횟수만으로 종료 금지 (안전망으로만 사용)
+- "end_turn" = 루프 종료 (정상 완료)
+- "tool_use" = 툴 실행 후 계속
+- 텍스트로 종료 판단 금지
+- 고정 횟수만으로 종료 금지 (안전망으로만 사용)
 ```
 
 > 다음: [Chapter 05: 멀티에이전트 시스템 설계](05_multi_agent.md)

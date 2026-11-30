@@ -62,6 +62,6 @@
 
 ### 참고한 공식 문서
 
-- Anthropic Partner Academy — FAQ(시험 형식·소요 시간·감독 규정): https://anthropic-partners.skilljar.com/page/faq-certifications
-- 시험 형식·문항 수·시간 정리 (2026): https://www.exambyexam.com/exams/claude-certified-architect-foundations/
-- Anthropic Partner Academy — CCAR-F 인증 페이지: https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
+- Anthropic Partner Academy — FAQ(시험 형식·소요 시간·감독 규정): [skilljar.com](https://anthropic-partners.skilljar.com/page/faq-certifications)
+- 시험 형식·문항 수·시간 정리 (2026): [exambyexam.com](https://www.exambyexam.com/exams/claude-certified-architect-foundations/)
+- Anthropic Partner Academy — CCAR-F 인증 페이지: [skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)

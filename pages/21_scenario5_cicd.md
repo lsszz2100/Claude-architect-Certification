@@ -101,7 +101,7 @@ jobs:
             const issues = result.issues || [];
             
             if (issues.length > 0) {
-              const comment = issues.map(i => 
+              const comment = issues.map(i =>
                 `**${i.severity.toUpperCase()}**: ${i.file}:${i.line}\n${i.description}`
               ).join('\n\n');
               
@@ -109,7 +109,7 @@ jobs:
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 issue_number: context.issue.number,
-                body: `## 🔐 보안 분석 결과\n\n${comment}`
+                body: `## 보안 분석 결과\n\n${comment}`
               });
             }
       
@@ -119,7 +119,7 @@ jobs:
           CRITICAL=$(echo $RESULT | jq '[.issues[] | select(.severity == "critical")] | length')
           
           if [ "$CRITICAL" -gt "0" ]; then
-            echo "❌ 심각한 보안 취약점 발견: ${CRITICAL}개"
+            echo "심각한 보안 취약점 발견: ${CRITICAL}개"
             exit 1
           fi
 ```

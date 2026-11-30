@@ -92,6 +92,6 @@ Claude Certified Architect는 "Claude Code를 쓸 줄 아는가"보다 **"팀에
 - Claude Code Docs — Overview(표면·설치): https://code.claude.com/docs/en/overview
 - Claude Code Docs — Setup(설치 방법 전체): https://code.claude.com/docs/en/setup
 - Claude Code Docs — Model configuration: https://code.claude.com/docs/en/model-config
-- Anthropic — Models overview: https://platform.claude.com/docs/en/models/overview
+- Anthropic — Models overview: [platform.claude.com](https://platform.claude.com/docs/en/models/overview)
 
 > 다음: [09.2 CLAUDE.md 설정 계층 구조](09_2_claude_md.md)

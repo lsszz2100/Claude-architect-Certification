@@ -5,13 +5,13 @@
 ### 단일 책임 원칙
 
 ```python
-# ❌ 너무 많은 책임
+# 너무 많은 책임
 {
     "name": "customer_operations",
     "description": "고객 조회, 주문 확인, 환불 처리, 에스컬레이션을 수행합니다"
 }
 
-# ✅ 단일 책임
+# 단일 책임
 [
     {"name": "get_customer", "description": "고객 조회만"},
     {"name": "lookup_order", "description": "주문 조회만"},
@@ -39,13 +39,13 @@
 
 ```python
 # 통합이 좋은 경우: 항상 같이 사용되는 기능
-# ❌ 분리 과도: 같이 쓰이는 기능을 굳이 분리
+# 분리 과도: 같이 쓰이는 기능을 굳이 분리
 {"name": "get_customer_email"}
 {"name": "get_customer_phone"}
 # → 그냥 get_customer로 합치자
 
 # 분리가 좋은 경우: 독립적으로 사용되는 기능
-# ✅ 올바른 분리
+# 올바른 분리
 {"name": "get_customer"}    # 고객 정보
 {"name": "lookup_order"}    # 주문 정보 (독립적 사용 가능)
 ```

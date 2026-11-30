@@ -6,9 +6,9 @@
 ```
 우선순위:  낮음 ←─────────────────→ 높음
 
-~/.claude/CLAUDE.md          ← 사용자 (팀 공유 ❌)
+~/.claude/CLAUDE.md          ← 사용자 (팀 공유 X)
     ↓ (덮어쓰기)
-.claude/CLAUDE.md            ← 프로젝트 (팀 공유 ✅)
+.claude/CLAUDE.md            ← 프로젝트 (팀 공유 O)
     ↓ (덮어쓰기)
 src/CLAUDE.md                ← 서브디렉토리
     ↓ (덮어쓰기)

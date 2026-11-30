@@ -5,10 +5,10 @@
 단순히 오류 메시지만 전파하면 다음 에이전트/단계가 상황을 이해하기 어렵습니다.
 
 ```python
-# ❌ 단순한 오류 전파
+# 단순한 오류 전파
 raise Exception("데이터베이스 오류")
 
-# ✅ 구조화된 오류 컨텍스트
+# 구조화된 오류 컨텍스트
 return {
     "errorType": "database_timeout",
     "attemptedQuery": "SELECT * FROM orders WHERE customer_id = 123",
@@ -67,13 +67,13 @@ def handle_subagent_error(error: dict, partial_results: list) -> dict:
 
 ```
 에러 전파 시 반드시 포함:
-✅ 오류 유형 (errorType)
-✅ 시도된 작업 (attemptedQuery/Task)
-✅ 부분 결과 (partialResults)
-✅ 재시도 가능 여부 (isRetryable)
-✅ 대안 방법 (suggestedAlternatives)
+- 오류 유형 (errorType)
+- 시도된 작업 (attemptedQuery/Task)
+- 부분 결과 (partialResults)
+- 재시도 가능 여부 (isRetryable)
+- 대안 방법 (suggestedAlternatives)
 
-❌ 포함하면 안 되는 것:
+- 포함하면 안 되는 것:
 - 스택 트레이스 전체 (민감한 내부 정보)
 - 데이터베이스 연결 문자열
 ```

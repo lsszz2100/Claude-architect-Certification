@@ -74,7 +74,7 @@
 
 ### 참고한 공식 문서
 
-- Anthropic Partner Academy — CCAR-F 인증 페이지(도메인 개요): https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
-- Anthropic Partner Academy — FAQ: https://anthropic-partners.skilljar.com/page/faq-certifications
-- 도메인 가중치 정리(2026-11 확인): https://www.velza.com/blog/ccar-f-exam-guide-changes/
-- Claude Docs — Prompt engineering overview: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Anthropic Partner Academy — CCAR-F 인증 페이지(도메인 개요): [skilljar.com](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)
+- Anthropic Partner Academy — FAQ: [skilljar.com](https://anthropic-partners.skilljar.com/page/faq-certifications)
+- 도메인 가중치 정리(2026-11 확인): [velza.com](https://www.velza.com/blog/ccar-f-exam-guide-changes/)
+- Claude Docs — Prompt engineering overview: [platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)

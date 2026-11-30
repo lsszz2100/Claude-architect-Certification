@@ -19,7 +19,7 @@ import json
 
 client = anthropic.Anthropic()
 
-# ❌ 잘못된 스키마: nullable 없음
+# 잘못된 스키마: nullable 없음
 BAD_SCHEMA = {
     "type": "object",
     "properties": {
@@ -33,7 +33,7 @@ BAD_SCHEMA = {
 }
 # 문제: tax_rate나 discount_code가 없으면 LLM이 값을 만들어냄 (환각)
 
-# ✅ 올바른 스키마: nullable 필드 사용
+# 올바른 스키마: nullable 필드 사용
 GOOD_SCHEMA = {
     "type": "object",
     "properties": {
@@ -239,10 +239,10 @@ def build_extraction_prompt(document: str) -> str:
 def process_document_result(raw_result: dict) -> dict:
     """빈 결과와 접근 실패를 명확히 구분"""
     
-    # ❌ 모든 null을 같게 취급
+    # 모든 null을 같게 취급
     # if not result: return "데이터 없음"
     
-    # ✅ 명확한 구분
+    # 명확한 구분
     if raw_result.get("access_error"):
         return {
             "status": "access_failed",

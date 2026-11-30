@@ -13,7 +13,7 @@
 ## Plan Mode 사용 기준
 
 ```
-✅ Plan Mode 사용:
+- Plan Mode 사용:
 - 45개 이상 파일에 영향
 - 아키텍처적 결정 필요
 - 마이크로서비스 분리
@@ -25,7 +25,7 @@
 ## Direct Execution 사용 기준
 
 ```
-✅ Direct Execution 사용:
+- Direct Execution 사용:
 - 단일 파일 버그 수정
 - 명확한 스택 트레이스로 파악된 오류
 - 간단한 함수 추가
@@ -51,10 +51,10 @@
 ## 잘못된 판단 예시
 
 ```
-❌ 항상 Plan Mode: 시간 낭비
-❌ 항상 Direct: 대형 변경 시 실수 위험
+- 항상 Plan Mode: 시간 낭비
+- 항상 Direct: 대형 변경 시 실수 위험
 
-✅ 올바른 판단:
+- 올바른 판단:
 "import 문 하나 추가" → Direct (단순)
 "전체 API v1→v2 마이그레이션" → Plan Mode (대규모)
 ```

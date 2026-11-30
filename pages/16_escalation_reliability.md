@@ -11,15 +11,15 @@
 
 ```
 에스컬레이션해야 하는 경우:
-✅ 고객이 명시적으로 사람과 통화하고 싶다고 요청
-✅ 정책에 명시되지 않은 예외 상황 (정책 공백)
-✅ 의미 있는 진전이 불가능한 상태
-✅ 법적/규정 관련 문제
+- 고객이 명시적으로 사람과 통화하고 싶다고 요청
+- 정책에 명시되지 않은 예외 상황 (정책 공백)
+- 의미 있는 진전이 불가능한 상태
+- 법적/규정 관련 문제
 
 에스컬레이션하면 안 되는 경우:
-❌ 단순히 복잡해 보이는 케이스
-❌ 자신감(confidence score)이 낮을 때
-❌ 고객이 불만족스러워 보일 때 (감정 기반 판단)
+- 단순히 복잡해 보이는 케이스
+- 자신감(confidence score)이 낮을 때
+- 고객이 불만족스러워 보일 때 (감정 기반 판단)
 ```
 
 ### 시스템 프롬프트에 명시적 기준 포함
@@ -78,10 +78,10 @@ def handle_customer_lookup(name: str, results: list) -> dict:
         return {"action": "proceed", "customer": results[0]}
     
     else:
-        # ❌ 잘못된 방법: 휴리스틱으로 선택
+        # 잘못된 방법: 휴리스틱으로 선택
         # return {"action": "proceed", "customer": results[0]}  # 첫 번째 선택!
         
-        # ✅ 올바른 방법: 추가 식별자 요청
+        # 올바른 방법: 추가 식별자 요청
         return {
             "action": "request_more_info",
             "message": f"'{name}'으로 {len(results)}명의 고객을 찾았습니다. 다음 중 하나를 알려주세요: 이메일 주소, 주문 번호, 전화번호",
@@ -107,7 +107,7 @@ def web_search_agent(query: str):
         }
     
     except TimeoutError:
-        # ✅ 구조화된 에러 컨텍스트 반환
+        # 구조화된 에러 컨텍스트 반환
         return {
             "success": False,
             "errorType": "timeout",
@@ -202,22 +202,22 @@ structured_finding_schema = {
 ### 상충 정보 처리
 
 ```python
-# ❌ 잘못된 방법: 하나를 임의로 선택
+# 잘못된 방법: 하나를 임의로 선택
 conflicting_stats = [
     {"value": "45% 성장", "source": "IDC 2025"},
     {"value": "38% 성장", "source": "Gartner 2025"}
 ]
 final_stat = conflicting_stats[0]["value"]  # 임의 선택!
 
-# ✅ 올바른 방법: 두 수치 모두 보존하고 주석 달기
+# 올바른 방법: 두 수치 모두 보존하고 주석 달기
 report_section = """
 ## AI 시장 성장률 (2025)
 
-> ⚠️ 출처에 따라 다른 수치가 보고됩니다:
+> 출처에 따라 다른 수치가 보고됩니다:
 > - IDC (2025.01): **45% 성장** 전망
 > - Gartner (2025.01): **38% 성장** 전망
-> 
-> 방법론 차이에 의한 것으로 추정되며, 
+>
+> 방법론 차이에 의한 것으로 추정되며,
 > 결정 시 두 수치 모두 고려하시기 바랍니다.
 """
 ```

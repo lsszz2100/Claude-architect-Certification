@@ -36,9 +36,9 @@ claude "payment.py 파일의 환불 로직을 검토해줘"
 ### 계층 구조
 
 ```
-~/.claude/CLAUDE.md          ← 사용자 수준 (개인 설정, 팀 공유 ❌)
+~/.claude/CLAUDE.md          ← 사용자 수준 (개인 설정, 팀 공유 X)
     ↓ (낮은 우선순위)
-.claude/CLAUDE.md            ← 프로젝트 수준 (팀 공유 ✅)
+.claude/CLAUDE.md            ← 프로젝트 수준 (팀 공유 O)
 또는 CLAUDE.md (루트)
     ↓
 src/payment/CLAUDE.md        ← 디렉토리 수준 (해당 디렉토리 전용)

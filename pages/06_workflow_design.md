@@ -26,14 +26,14 @@
 ### 실제 구현 비교
 
 ```python
-# ❌ 잘못된 방법: 프롬프트만으로 순서 강제
+# 잘못된 방법: 프롬프트만으로 순서 강제
 system_prompt = """
-중요: 반드시 get_customer를 먼저 호출한 후에만 
+중요: 반드시 get_customer를 먼저 호출한 후에만
 process_refund를 호출하세요.
 """
 # → 12%의 경우에 무시됨 (실제 시험 시나리오 수치!)
 
-# ✅ 올바른 방법: 프로그래밍적 게이트
+# 올바른 방법: 프로그래밍적 게이트
 class RefundWorkflow:
     def __init__(self):
         self.customer_verified = False
@@ -202,10 +202,10 @@ claude --resume "payment-bug-investigation"
 ### 세션 재개 시 주의사항
 
 ```python
-# ❌ 잘못된 방법: 파일이 변경된 후 세션 재개 시 알리지 않음
+# 잘못된 방법: 파일이 변경된 후 세션 재개 시 알리지 않음
 # (에이전트가 오래된 파일 내용을 기억하고 있을 수 있음)
 
-# ✅ 올바른 방법: 변경된 파일을 명시적으로 알림
+# 올바른 방법: 변경된 파일을 명시적으로 알림
 resume_context = """
 세션을 재개합니다. 마지막 세션 이후 변경 사항:
 - payment/processor.py: 환불 로직 수정됨 (재검토 필요)

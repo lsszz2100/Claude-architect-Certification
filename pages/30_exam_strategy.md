@@ -11,7 +11,7 @@
 | 합격 점수 | 1000점 만점 중 720점 |
 | 시나리오 | 6개 중 4개 무작위 선택 |
 | 오답 감점 | 없음 |
-| 응시 플랫폼 | https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request |
+| 응시 플랫폼 | [skilljar.com](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) |
 
 ## 문제 분석 프레임워크
 
@@ -111,27 +111,27 @@ JSON 구문 오류               → tool_use 사용
 ### 항상 틀린 선택지 패턴
 
 ```
-❌ 함정 1: "프롬프트에 강조하면 된다"
+- 함정 1: "프롬프트에 강조하면 된다"
    → Critical 비즈니스 로직은 프로그래밍적 강제 필요
    → 예외: 스타일/형식은 프롬프트 지시 가능
 
-❌ 함정 2: "감정/자신감으로 에스컬레이션"
+- 함정 2: "감정/자신감으로 에스컬레이션"
    → 항상 틀림 (고객이 화남, 자신감 낮음 등)
    → 명시적 요청, 정책 공백, 진전 불가만 에스컬레이션
 
-❌ 함정 3: "더 많은 툴 제공"
+- 함정 3: "더 많은 툴 제공"
    → 툴 수 증가 = 선택 신뢰도 감소
    → 전문화된 에이전트로 분리
 
-❌ 함정 4: "같은 세션에서 리뷰"
+- 함정 4: "같은 세션에서 리뷰"
    → 자기 리뷰 = 편향 공유
    → 독립 인스턴스 사용
 
-❌ 함정 5: "복잡한 분류기/라우터 추가"
+- 함정 5: "복잡한 분류기/라우터 추가"
    → 근본 원인 (설명 부족)을 해결하지 않음
    → 과도한 엔지니어링
 
-❌ 함정 6: "Batch API를 실시간 작업에"
+- 함정 6: "Batch API를 실시간 작업에"
    → Batch API = 지연 허용 + 비차단 작업
    → pre-merge 체크는 실시간 필요
 ```
@@ -213,7 +213,7 @@ JSON 구문 오류               → tool_use 사용
 ### 응시 전 (2시간 전)
 
 1. 치트시트 마지막으로 훑어보기
-2. 등록 확인: https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
+2. 등록 확인: [skilljar.com](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request)
 3. 조용한 환경 확보
 4. 물 한 잔 준비
 

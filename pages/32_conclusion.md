@@ -15,30 +15,30 @@
 
 ```
 Domain 1: Agentic Architecture
-  ✅ 에이전틱 루프를 stop_reason으로 올바르게 제어
-  ✅ 멀티에이전트 시스템에서 컨텍스트 명시적 전달
-  ✅ Critical 비즈니스 로직은 프로그래밍적으로 강제
-  ✅ 병렬 서브에이전트로 처리 속도 향상
+  - 에이전틱 루프를 stop_reason으로 올바르게 제어
+  - 멀티에이전트 시스템에서 컨텍스트 명시적 전달
+  - Critical 비즈니스 로직은 프로그래밍적으로 강제
+  - 병렬 서브에이전트로 처리 속도 향상
 
 Domain 2: Tool Design & MCP
-  ✅ 좋은 툴 설명이 LLM 선택의 핵심
-  ✅ 에러 분류 (transient vs validation vs business vs permission)
-  ✅ MCP로 외부 시스템을 표준화된 방식으로 연결
+  - 좋은 툴 설명이 LLM 선택의 핵심
+  - 에러 분류 (transient vs validation vs business vs permission)
+  - MCP로 외부 시스템을 표준화된 방식으로 연결
 
 Domain 3: Claude Code
-  ✅ CLAUDE.md 계층으로 팀 전체 가이드라인 관리
-  ✅ CI/CD에서 -p 플래그로 비대화형 실행
-  ✅ Plan Mode로 대규모 변경의 안전성 확보
+  - CLAUDE.md 계층으로 팀 전체 가이드라인 관리
+  - CI/CD에서 -p 플래그로 비대화형 실행
+  - Plan Mode로 대규모 변경의 안전성 확보
 
 Domain 4: Prompt Engineering
-  ✅ 모호한 지시를 명시적 기준으로 교체
-  ✅ tool_use로 구조화된 출력 보장
-  ✅ nullable 필드로 환각 방지
+  - 모호한 지시를 명시적 기준으로 교체
+  - tool_use로 구조화된 출력 보장
+  - nullable 필드로 환각 방지
 
 Domain 5: Context Management
-  ✅ Lost-in-the-Middle 효과 완화
-  ✅ 에스컬레이션을 감정이 아닌 기준으로 판단
-  ✅ 상충 정보를 임의 선택 없이 투명하게 보고
+  - Lost-in-the-Middle 효과 완화
+  - 에스컬레이션을 감정이 아닌 기준으로 판단
+  - 상충 정보를 임의 선택 없이 투명하게 보고
 ```
 
 ### 사고 방식의 변화

@@ -71,8 +71,8 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 
 | 채널 | 링크 |
 |------|------|
-| 📧 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
-| 💬 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
+| 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
+| 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
 
 ---
 

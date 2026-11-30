@@ -46,11 +46,11 @@ error_response = {
 ## 빈 결과 vs 에러 구분
 
 ```python
-# ❌ 잘못된 방법: 빈 결과를 에러로 처리
+# 잘못된 방법: 빈 결과를 에러로 처리
 if not results:
     return {"isError": True, "message": "결과 없음"}
 
-# ✅ 올바른 방법: 빈 결과와 에러를 구분
+# 올바른 방법: 빈 결과와 에러를 구분
 def search_orders(customer_id: str):
     try:
         results = db.query(customer_id)
