@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 5 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 5 해설
 
 [← Chapter 20](20_scenario4_developer_productivity.md) | [목차](../TOC.md) | [Chapter 22: 시나리오 6 →](22_scenario6_data_extraction.md)
-
----
 
 ## 시나리오 개요
 
 > 당신은 DevOps 팀에서 Claude를 CI/CD 파이프라인에 통합하고 있습니다.
 > 자동화된 코드 품질 검사, 보안 스캔, 테스트 분석을 구현합니다.
 > 파이프라인은 완전 비대화형(headless)으로 실행되어야 합니다.
-
----
 
 ## 핵심 개념: 비대화형 모드
 
@@ -50,8 +45,6 @@ claude -p "$(cat pr_diff.txt)를 분석하세요" --output-format json
                       - CI/CD 파이프라인에 임베드
                       - 자동 종료
 ```
-
----
 
 ## GitHub Actions 통합
 
@@ -167,8 +160,6 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 ```
 
----
-
 ## Batch API 활용
 
 ### 대량 코드 분석
@@ -218,7 +209,6 @@ JSON 형식으로 응답:
     
     return batch.id
 
-
 def get_batch_results(batch_id: str) -> dict:
     """배치 결과 수집"""
     
@@ -231,7 +221,6 @@ def get_batch_results(batch_id: str) -> dict:
     
     return results
 
-
 # 야간 코드베이스 분석 (비차단 작업에 적합)
 def nightly_analysis():
     import glob
@@ -243,8 +232,6 @@ def nightly_analysis():
     print(f"야간 분석 시작: {batch_id}")
     print("내일 아침 결과를 확인하세요")
 ```
-
----
 
 ## 출력 형식 처리
 
@@ -273,7 +260,6 @@ def run_claude_analysis(prompt: str, schema: dict = None) -> dict:
         raise RuntimeError(f"Claude Code 실행 실패: {result.stderr}")
     
     return json.loads(result.stdout)
-
 
 # 파이프라인에서 사용
 analysis_schema = {
@@ -306,8 +292,6 @@ print(f"품질 점수: {result['score']}/100")
 print(f"합격: {result['passed']}")
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q: CI/CD 비대화형 모드
@@ -323,8 +307,6 @@ D) 모델 이름 정확성
 
 정답: B — CI/CD 파이프라인에는 반드시 -p 플래그 사용 (비대화형 모드)
 
----
-
 ### Q: Batch API vs 실시간 처리
 
 상황: 다음 두 작업 중 Batch API에 적합한 것은?
@@ -334,9 +316,7 @@ B) 매주 일요일 밤 전체 코드베이스 품질 분석 (다음 날 아침 
 
 정답: B — Batch API는 비차단 작업(야간 분석, 주간 보고서)에 적합. pre-merge 체크는 즉각 응답이 필요하므로 부적합
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 | 개념 | 핵심 내용 |
 |------|---------|
@@ -346,6 +326,4 @@ B) 매주 일요일 밤 전체 코드베이스 품질 분석 (다음 날 아침 
 | Batch API | 50% 비용 절감, 24시간, 비차단 작업 |
 | pre-merge 체크 | 실시간 필요 → Batch API 부적합 |
 
----
-
-> 🔗 다음 챕터: [시나리오 6 — 데이터 추출 파이프라인](22_scenario6_data_extraction.md)
+> 다음 챕터: [시나리오 6 — 데이터 추출 파이프라인](22_scenario6_data_extraction.md)

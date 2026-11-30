@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 자주 출제
-
----
+> 2026년 04월 05일 기준  
+> 시험 자주 출제
 
 ## 내장 툴 요약
 
@@ -12,8 +10,6 @@
 | Read | 파일 읽기 | 전체 파일 내용 |
 | Edit | 파일 수정 | 특정 텍스트 교체 |
 | Write | 파일 쓰기 | 전체 파일 재작성 |
-
----
 
 ## 상세 사용 기준
 
@@ -61,8 +57,6 @@ content = Read("/path/to/file.py")  # 먼저 읽기
 Write("/path/to/file.py", modified_content)
 ```
 
----
-
 ## 결정 플로우차트
 
 ```
@@ -73,8 +67,6 @@ Write("/path/to/file.py", modified_content)
 전체를 다시 쓰고 싶다  → Read → Write
 새 파일을 만들고 싶다  → Write
 ```
-
----
 
 ## 시험 함정
 
@@ -90,6 +82,4 @@ A: Edit (old_string이 파일 내 유일해야 함) ← 정답
    유일하지 않으면 → Read 후 Write
 ```
 
----
-
-> 🔗 다음: [Chapter 09: Claude Code 실전 활용](09_claude_code.md)
+> 다음: [Chapter 09: Claude Code 실전 활용](09_claude_code.md)

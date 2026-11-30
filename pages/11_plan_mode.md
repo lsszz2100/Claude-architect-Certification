@@ -1,14 +1,11 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 3 — 언제 Plan Mode를 사용하는가?
-
+> 2026년 04월 05일 기준  
+> Domain 3 — 언제 Plan Mode를 사용하는가?
 
 [← Chapter 10](10_commands_skills.md) | [목차](../TOC.md) | [Chapter 12: 프롬프트 엔지니어링 →](12_prompt_basics.md)
 
----
-
 ## 11.1 Plan Mode vs Direct Execution
 
-> 🎯 시험 출제: 복잡도에 따른 선택
+> 시험 출제: 복잡도에 따른 선택
 
 ### Plan Mode란?
 
@@ -49,11 +46,9 @@ Plan Mode 적합:                    Direct Execution 적합:
     NO  → Direct Execution
 ```
 
----
-
 ## 11.2 반복 개선 기법
 
-> 🎯 시험 출제: 입력/출력 예시가 가장 효과적
+> 시험 출제: 입력/출력 예시가 가장 효과적
 
 ### 기법 1: 구체적 입력/출력 예시
 
@@ -138,11 +133,9 @@ fix_bug_2()  # 버그 2 수정 → 버그 1 수정 영향받을 수 있음!
 """
 ```
 
----
-
 ## 11.3 CI/CD 파이프라인 통합
 
-> 🎯 시험 출제: -p 플래그, --output-format json
+> 시험 출제: -p 플래그, --output-format json
 
 ### 비대화형 모드 실행
 
@@ -238,9 +231,7 @@ generate_code()  # 세션 A에서 생성
 review_code_independently()  # 세션 B에서 리뷰 → 더 객관적!
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - Plan Mode: 대규모, 다중 파일, 아키텍처 결정 작업에 사용
 - Direct Execution: 단일 파일, 명확한 버그 수정에 사용
@@ -248,6 +239,4 @@ review_code_independently()  # 세션 B에서 리뷰 → 더 객관적!
 - CI/CD: `-p` (비대화형), `--output-format json` (기계 처리 가능)
 - 코드 생성과 리뷰는 별도 세션으로 격리 → 더 객관적인 리뷰
 
----
-
-> 🔗 다음 챕터: [프롬프트 엔지니어링 기초](12_prompt_basics.md)
+> 다음 챕터: [프롬프트 엔지니어링 기초](12_prompt_basics.md)

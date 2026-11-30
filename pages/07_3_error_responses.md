@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — 에러 분류 암기 필수
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — 에러 분류 암기 필수
 
 ## 에러 응답 구조
 
@@ -16,18 +14,14 @@ error_response = {
 }
 ```
 
----
-
 ## 에러 카테고리 (암기 필수!)
 
 | errorCategory | isRetryable | 예시 |
 |--------------|-------------|------|
-| transient | ✅ True | 타임아웃, 서버 오류, 네트워크 장애 |
-| validation | ❌ False | 잘못된 입력 형식, 필수 필드 누락 |
-| business | ❌ False | 정책 위반, 한도 초과, 권한 없음 |
-| permission | ❌ False | 인증 실패, 접근 거부 |
-
----
+| transient | O True | 타임아웃, 서버 오류, 네트워크 장애 |
+| validation | X False | 잘못된 입력 형식, 필수 필드 누락 |
+| business | X False | 정책 위반, 한도 초과, 권한 없음 |
+| permission | X False | 인증 실패, 접근 거부 |
 
 ## 각 에러 유형 예시
 
@@ -48,8 +42,6 @@ error_response = {
 {"isError": True, "errorCategory": "permission", "isRetryable": False,
  "message": "이 고객 계정에 접근 권한이 없습니다."}
 ```
-
----
 
 ## 빈 결과 vs 에러 구분
 
@@ -79,6 +71,4 @@ def search_orders(customer_id: str):
         }
 ```
 
----
-
-> 🔗 다음: [07.4 tool_choice 사용법](07_4_tool_choice.md)
+> 다음: [07.4 tool_choice 사용법](07_4_tool_choice.md)

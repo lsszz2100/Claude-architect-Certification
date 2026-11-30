@@ -1,8 +1,6 @@
-> 📅 2026년 04월 05일 기준
+> 2026년 04월 05일 기준
 
----
-
-## tool_choice 옵션
+## `tool_choice` 옵션
 
 ```python
 # 1. auto: 자율 선택 (기본값)
@@ -27,8 +25,6 @@ response = client.messages.create(
 # 반드시 extract_invoice_data 툴 호출
 ```
 
----
-
 ## 각 옵션 사용 시나리오
 
 ```
@@ -45,8 +41,6 @@ any:
   tool_use로 JSON 구문 오류를 제거할 때
   extract_invoice_data처럼 명확한 스키마가 있을 때
 ```
-
----
 
 ## 실전 예시: 데이터 추출
 
@@ -69,9 +63,7 @@ for block in response.content:
         extracted_data = block.input
 ```
 
----
-
-## tool_choice와 JSON 품질
+## `tool_choice`와 JSON 품질
 
 ```
 tool_choice + 스키마 정의:
@@ -83,6 +75,4 @@ tool_choice + 스키마 정의:
 ⚠️ 미보장: 값이 실제로 정확한지 (의미적 검증 필요)
 ```
 
----
-
-> 🔗 다음: [Chapter 08: Model Context Protocol (MCP)](08_mcp.md)
+> 다음: [Chapter 08: Model Context Protocol (MCP)](08_mcp.md)

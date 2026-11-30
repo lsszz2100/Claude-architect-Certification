@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 가장 간단한 API 호출
 
@@ -20,8 +18,6 @@ message = client.messages.create(
 print(message.content[0].text)
 ```
 
----
-
 ## 응답 구조 이해
 
 ```python
@@ -33,8 +29,6 @@ print(message.usage.input_tokens)   # 사용된 입력 토큰
 print(message.usage.output_tokens)  # 사용된 출력 토큰
 print(message.content[0].text)      # 실제 응답 텍스트
 ```
-
----
 
 ## 시스템 프롬프트 추가
 
@@ -49,8 +43,6 @@ message = client.messages.create(
 )
 ```
 
----
-
 ## 스트리밍 응답
 
 ```python
@@ -63,8 +55,6 @@ with client.messages.stream(
     for text in stream.text_stream:
         print(text, end="", flush=True)
 ```
-
----
 
 ## ARIA 실습: 첫 번째 자동화 비서
 
@@ -90,6 +80,4 @@ def ask_aria(question: str) -> str:
 print(ask_aria("오늘 할 일 목록을 정리하는 방법을 알려주세요."))
 ```
 
----
-
-> 🔗 다음: [03.3 메시지 구조 이해하기](03_3_message_structure.md)
+> 다음: [03.3 메시지 구조 이해하기](03_3_message_structure.md)

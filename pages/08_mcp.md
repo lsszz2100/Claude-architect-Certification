@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 2 핵심 — MCP 설정과 리소스 설계
-
+> 2026년 04월 05일 기준  
+> Domain 2 핵심 — MCP 설정과 리소스 설계
 
 [← Chapter 07](07_tool_design.md) | [목차](../TOC.md) | [Chapter 09: Claude Code →](09_claude_code.md)
-
----
 
 ## 08.1 MCP란 무엇인가?
 
@@ -31,18 +28,16 @@ Claude ─── 직접 API ──→ Slack   Claude ─── MCP ──→ Sla
 | Resources | 콘텐츠 노출 | 이슈 목록, 문서 카탈로그, 스키마 |
 | Prompts | 워크플로우 템플릿 | 코드 리뷰 프롬프트, 분석 템플릿 |
 
----
-
 ## 08.2 MCP 서버 설정과 구성
 
-> 🎯 시험 출제: 프로젝트 범위 vs 사용자 범위
+> 시험 출제: 프로젝트 범위 vs 사용자 범위
 
 ### MCP 서버 범위
 
 | 범위 | 파일 위치 | 공유 여부 | 용도 |
 |------|----------|----------|------|
-| 프로젝트 범위 | `.mcp.json` (프로젝트 루트) | ✅ 팀 전체 공유 (버전 관리) | 팀 공통 툴링 |
-| 사용자 범위 | `~/.claude.json` | ❌ 개인만 사용 | 개인 실험용 |
+| 프로젝트 범위 | `.mcp.json` (프로젝트 루트) | O 팀 전체 공유 (버전 관리) | 팀 공통 툴링 |
+| 사용자 범위 | `~/.claude.json` | X 개인만 사용 | 개인 실험용 |
 
 ### .mcp.json 설정 예시
 
@@ -75,7 +70,7 @@ Claude ─── 직접 API ──→ Slack   Claude ─── MCP ──→ Sla
 }
 ```
 
-> ⚠️ `${변수명}` 형식으로 환경 변수를 참조하세요!  
+> `${변수명}` 형식으로 환경 변수를 참조하세요!  
 > API 키를 .mcp.json에 직접 하드코딩하면 Git에 노출될 위험이 있습니다.
 
 ### 개인용 MCP 서버 (~/.claude.json)
@@ -94,13 +89,11 @@ Claude ─── 직접 API ──→ Slack   Claude ─── MCP ──→ Sla
 }
 ```
 
----
-
 ## 08.3 MCP 툴과 리소스 설계
 
 ### MCP 리소스 활용
 
-> 🎯 리소스 = 탐색적 툴 호출 감소
+> 리소스 = 탐색적 툴 호출 감소
 
 ```python
 # ❌ 비효율적: 에이전트가 일일이 탐색해야 함
@@ -129,7 +122,7 @@ class JiraMCPServer:
 
 ### 커뮤니티 MCP vs 커스텀 MCP
 
-> 🎯 표준 통합에는 커뮤니티 MCP를 먼저 사용!
+> 표준 통합에는 커뮤니티 MCP를 먼저 사용!
 
 ```python
 # 의사결정 기준:
@@ -143,11 +136,9 @@ class JiraMCPServer:
 # ./crm_mcp_server.py 직접 작성
 ```
 
----
-
 ## 08.4 내장 툴 선택 기준
 
-> 🎯 시험 출제: Grep vs Glob vs Read vs Edit
+> 시험 출제: Grep vs Glob vs Read vs Edit
 
 ### 내장 툴 선택 가이드
 
@@ -196,9 +187,7 @@ edit(
 ❌ 비효율적: 처음부터 모든 파일 읽기
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - MCP = AI와 외부 시스템 연결의 표준 프로토콜
 - 프로젝트 범위 (`.mcp.json`): 팀 공유 / 사용자 범위 (`~/.claude.json`): 개인용
@@ -207,6 +196,4 @@ edit(
 - 표준 도구는 커뮤니티 MCP 우선, 특화 시스템은 커스텀
 - Grep(내용 검색) / Glob(파일 경로) / Read(전체 읽기) / Edit(부분 수정)
 
----
-
-> 🔗 다음 챕터: [Claude Code 실전 활용](09_claude_code.md)
+> 다음 챕터: [Claude Code 실전 활용](09_claude_code.md)

@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 세션 관리 기본
 
@@ -15,9 +13,7 @@ claude --resume "feature-auth-v2"
 claude --list-sessions
 ```
 
----
-
-## fork_session
+## `fork_session`
 
 ```
 fork_session: 공통 기준점에서 독립적인 탐색 경로 시작
@@ -41,8 +37,6 @@ fork_session: 공통 기준점에서 독립적인 탐색 경로 시작
 # A와 B의 결과를 비교하여 최선의 방법 선택
 ```
 
----
-
 ## context: fork in Skills
 
 ```markdown
@@ -56,8 +50,6 @@ context: fork    ← 현재 세션에 영향 없는 격리 실행
 자유롭게 실험해보세요.
 ```
 
----
-
 ## 세션 격리의 장점
 
 ```
@@ -67,8 +59,6 @@ context: fork    ← 현재 세션에 영향 없는 격리 실행
 ✅ 실패해도 메인 작업 보호
 ✅ 나중에 성공한 경로 병합 가능
 ```
-
----
 
 ## 장기 세션 관리 팁
 
@@ -90,6 +80,4 @@ SCRATCHPAD = """
 """
 ```
 
----
-
-> 🔗 다음: [Chapter 07: 효과적인 툴 설계](07_tool_design.md)
+> 다음: [Chapter 07: 효과적인 툴 설계](07_tool_design.md)

@@ -1,20 +1,16 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 빈출 주제
+> 2026년 04월 05일 기준  
+> 시험 빈출 주제
 
----
-
-## stop_reason 값 목록
+## `stop_reason` 값 목록
 
 | stop_reason | 의미 | 루프 처리 |
 |-------------|------|----------|
-| `"end_turn"` | 모델이 완료 신호 | 루프 종료 ✅ |
+| `"end_turn"` | 모델이 완료 신호 | 루프 종료 O |
 | `"tool_use"` | 툴 호출 필요 | 툴 실행 후 계속 |
 | `"max_tokens"` | 토큰 한계 도달 | 처리 필요 (오류 or 계속) |
 | `"stop_sequence"` | 지정한 중단 시퀀스 감지 | 조건에 따라 처리 |
 
----
-
-## 각 stop_reason 처리 방법
+## 각 `stop_reason` 처리 방법
 
 ```python
 if response.stop_reason == "end_turn":
@@ -39,9 +35,7 @@ elif response.stop_reason == "stop_sequence":
     handle_stop_sequence(response)
 ```
 
----
-
-## ❌ 절대 하면 안 되는 패턴
+## X 절대 하면 안 되는 패턴
 
 ```python
 # ❌ 텍스트로 종료 판단
@@ -62,8 +56,6 @@ for i in range(10):  # ← 단독으로 사용 금지
 - 텍스트 기반 감지는 신뢰할 수 없음
 - `stop_reason`만이 모델의 공식 완료 신호
 
----
-
 ## 시험 핵심 정리
 
 ```
@@ -73,6 +65,4 @@ for i in range(10):  # ← 단독으로 사용 금지
 ❌ 고정 횟수만으로 종료 금지 (안전망으로만 사용)
 ```
 
----
-
-> 🔗 다음: [Chapter 05: 멀티에이전트 시스템 설계](05_multi_agent.md)
+> 다음: [Chapter 05: 멀티에이전트 시스템 설계](05_multi_agent.md)

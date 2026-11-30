@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 5: 15% — Lost-in-the-Middle, 구조화된 사실 추출
-
+> 2026년 04월 05일 기준  
+> Domain 5: 15% — Lost-in-the-Middle, 구조화된 사실 추출
 
 [← Chapter 14](14_batch_review.md) | [목차](../TOC.md) | [Chapter 16: 에스컬레이션 →](16_escalation_reliability.md)
-
----
 
 ## 15.1 컨텍스트 창의 한계와 대응
 
@@ -40,11 +37,9 @@ def trim_order_result(raw_order: dict) -> dict:
     }
 ```
 
----
-
 ## 15.2 Lost-in-the-Middle 효과
 
-> 🎯 시험 최빈출 개념
+> 시험 최빈출 개념
 
 ### 현상 설명
 
@@ -82,8 +77,6 @@ def structure_for_attention(data: dict) -> str:
 중요: 위의 핵심 사실과 일치하는지 확인하세요.
 """
 ```
-
----
 
 ## 15.3 Progressive Summarization 주의점
 
@@ -150,15 +143,11 @@ def process_customer_request(customer_data: dict, user_message: str):
     )
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 툴 결과 트리밍: 불필요한 필드 제거로 컨텍스트 절약
 - Lost-in-the-Middle: 중간 정보가 누락될 수 있음 → 중요 정보는 앞뒤에 배치
 - 요약 시 수치(금액, 날짜, 주문번호) 반드시 보존
 - 구조화된 사실 블록: 매 프롬프트에 핵심 사실 포함
 
----
-
-> 🔗 다음 챕터: [에스컬레이션과 신뢰성](16_escalation_reliability.md)
+> 다음 챕터: [에스컬레이션과 신뢰성](16_escalation_reliability.md)

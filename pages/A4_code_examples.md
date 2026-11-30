@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 💻 바로 실행 가능한 핵심 코드 패턴
-
+> 2026년 04월 05일 기준  
+> 바로 실행 가능한 핵심 코드 패턴
 
 [← 부록 C](A3_resources.md) | [목차](../TOC.md)
-
----
 
 ## 1. 기본 에이전틱 루프
 
@@ -54,8 +51,6 @@ def run_agent(user_message: str, tools: list) -> str:
     return "예기치 않은 종료"
 ```
 
----
-
 ## 2. 프로그래밍적 게이트
 
 ```python
@@ -100,9 +95,7 @@ class WorkflowGate:
         return {"error": f"Unknown tool: {tool_name}"}
 ```
 
----
-
-## 3. tool_use로 구조화된 데이터 추출
+## 3. `tool_use`로 구조화된 데이터 추출
 
 ```python
 def extract_invoice_data(document_text: str) -> dict:
@@ -149,8 +142,6 @@ def extract_invoice_data(document_text: str) -> dict:
     return {}
 ```
 
----
-
 ## 4. PostToolUse Hook
 
 ```python
@@ -167,8 +158,6 @@ def post_tool_use_normalizer(tool_name: str, raw_result: dict) -> dict:
     
     return raw_result
 ```
-
----
 
 ## 5. Batch API 활용
 
@@ -196,8 +185,6 @@ def batch_analyze(texts: list[str]) -> str:
     return batch.id  # 비차단, 나중에 결과 확인
 ```
 
----
-
 ## 6. 멀티에이전트 병렬 실행
 
 ```python
@@ -219,8 +206,6 @@ def run_parallel_subagents(tasks: list[dict]) -> list[str]:
         futures = [executor.submit(run_single_agent, task) for task in tasks]
         return [f.result() for f in futures]
 ```
-
----
 
 ## 7. .mcp.json 템플릿
 
@@ -245,8 +230,6 @@ def run_parallel_subagents(tasks: list[dict]) -> list[str]:
   }
 }
 ```
-
----
 
 ## 8. CI/CD 통합
 
@@ -273,6 +256,4 @@ fi
 echo "✅ 코드 리뷰 통과"
 ```
 
----
-
-> 🔗 이 책의 처음으로: [이 책을 읽는 방법](00_how_to_read.md)
+> 이 책의 처음으로: [이 책을 읽는 방법](00_how_to_read.md)

@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 1: 27% 비중 — 가장 중요한 챕터
-
+> 2026년 04월 05일 기준  
+> Domain 1: 27% 비중 — 가장 중요한 챕터
 
 [← Chapter 03](03_api_basics.md) | [목차](../TOC.md) | [Chapter 05: 멀티에이전트 시스템 →](05_multi_agent.md)
-
----
 
 ## 04.1 에이전트란 무엇인가?
 
@@ -34,11 +31,9 @@ ARIA 비서 시나리오:
 
 이 모든 과정을 사람의 개입 없이 자동으로 처리합니다.
 
----
-
 ## 04.2 에이전틱 루프의 핵심 원리
 
-> 🎯 시험 최빈출 포인트!
+> 시험 최빈출 포인트!
 
 ### 에이전틱 루프 작동 방식
 
@@ -64,13 +59,11 @@ ARIA 비서 시나리오:
 └─────────────────────────────────────────┘
 ```
 
----
+## 04.3 `stop_reason` 이해하기
 
-## 04.3 stop_reason 이해하기
+> 시험 직출 — 반드시 암기
 
-> 🎯 시험 직출 — 반드시 암기
-
-### stop_reason 종류
+### `stop_reason` 종류
 
 | stop_reason | 의미 | 다음 행동 |
 |-------------|------|----------|
@@ -141,7 +134,6 @@ def run_agent(tools, system_prompt, user_message):
     
     return None
 
-
 def execute_tool(tool_name: str, tool_input: dict):
     """툴 실행 함수 (실제 구현 필요)"""
     if tool_name == "search_emails":
@@ -152,7 +144,7 @@ def execute_tool(tool_name: str, tool_input: dict):
     return {"error": f"Unknown tool: {tool_name}"}
 ```
 
-### ⚠️ 자주 틀리는 안티패턴
+### 자주 틀리는 안티패턴
 
 ```python
 # ❌ 잘못된 방법 1: 텍스트 내용으로 루프 종료 판단
@@ -172,22 +164,21 @@ if response.stop_reason == "end_turn":
     break
 ```
 
----
-
 ## 에이전트 설계 원칙
 
 ### 1. 최소 권한 원칙
+
 에이전트에게 꼭 필요한 툴만 제공합니다.
 
 ### 2. 투명성 원칙
+
 모든 툴 호출과 결과를 로깅합니다.
 
 ### 3. 안전 게이트 원칙
+
 중요한 작업(돈, 데이터 삭제 등)은 반드시 사람의 확인을 거칩니다.
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 에이전트 = 목표를 위해 자율적으로 툴을 사용하는 시스템
 - 에이전틱 루프: Claude 요청 → stop_reason 확인 → 툴 실행 → 반복
@@ -195,6 +186,4 @@ if response.stop_reason == "end_turn":
 - `stop_reason == "tool_use"` → 툴 실행 후 결과 추가
 - 절대 텍스트 내용이나 고정 반복 횟수로 루프를 제어하지 말 것
 
----
-
-> 🔗 다음 챕터: [멀티에이전트 시스템 설계](05_multi_agent.md)
+> 다음 챕터: [멀티에이전트 시스템 설계](05_multi_agent.md)

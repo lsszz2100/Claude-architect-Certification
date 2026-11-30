@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 2 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 2 해설
 
 [← Chapter 17](17_scenario1_customer_support.md) | [목차](../TOC.md) | [Chapter 19: 시나리오 3 →](19_scenario3_multi_agent.md)
-
----
 
 ## 시나리오 개요
 
 > 당신은 소프트웨어 개발 팀을 위해 Claude Code를 구성하고 있습니다.
 > 팀은 React/TypeScript 프론트엔드와 Python 백엔드를 가진 대규모 모노레포를 관리합니다.
 > 목표: Claude Code를 생산성 도구로 효과적으로 통합하고, 코드 품질을 유지하면서 개발 속도를 높이는 것
-
----
 
 ## 핵심 아키텍처 결정
 
@@ -141,8 +136,6 @@ allowed-tools: Bash
 $ARGUMENTS
 ```
 
----
-
 ## Plan Mode vs Direct Execution 판단
 
 ### Plan Mode 사용 시나리오
@@ -172,8 +165,6 @@ $ARGUMENTS
                 ├─ 아니오 → Direct Execution
                 └─ 예 → Plan Mode
 ```
-
----
 
 ## CI/CD 통합
 
@@ -224,8 +215,6 @@ claude -p "분석 수행" \
   --json-schema '{"type": "object", "properties": {"issues": {"type": "array"}}}'
 ```
 
----
-
 ## 세션 관리 전략
 
 ### 장기 세션 관리
@@ -254,8 +243,6 @@ context: fork    ← 격리된 서브에이전트로 실행
 독립적으로 코드를 분석합니다.
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q: 디렉토리별 규칙 적용
@@ -271,8 +258,6 @@ D) `config.json`의 rules 배열에 규칙 정의
 
 정답: B — `.claude/rules/`의 YAML 파일에 `paths` frontmatter로 glob 패턴 지정
 
----
-
 ### Q: Plan Mode 판단
 
 상황: 모노리식 앱을 6개의 마이크로서비스로 분리하는 작업을 시작합니다.
@@ -286,9 +271,7 @@ D) CI/CD 파이프라인을 먼저 설정
 
 정답: B — 45개+ 파일, 아키텍처 결정, 마이크로서비스 분리 → Plan Mode 사용 기준 충족
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 | 개념 | 핵심 내용 |
 |------|---------|
@@ -299,6 +282,4 @@ D) CI/CD 파이프라인을 먼저 설정
 | -p 플래그 | CI/CD 비대화형 모드 필수 |
 | context: fork | 격리된 독립 탐색 |
 
----
-
-> 🔗 다음 챕터: [시나리오 3 — 멀티에이전트 연구 시스템](19_scenario3_multi_agent.md)
+> 다음 챕터: [시나리오 3 — 멀티에이전트 연구 시스템](19_scenario3_multi_agent.md)

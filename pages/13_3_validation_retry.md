@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 검증-재시도 패턴
 
@@ -34,8 +32,6 @@ def extract_with_retry(document: str, max_retries: int = 3) -> dict:
     return {"data": result, "validation_errors": errors}
 ```
 
----
-
 ## 검증 레이어 설계
 
 ```python
@@ -68,8 +64,6 @@ def validate(data: dict) -> list[str]:
     return errors
 ```
 
----
-
 ## 재시도 전략
 
 ```
@@ -84,6 +78,4 @@ def validate(data: dict) -> list[str]:
 최대 재시도: 3회 (기본값)
 ```
 
----
-
-> 🔗 다음: [Chapter 14: 배치 처리와 리뷰 아키텍처](14_batch_review.md)
+> 다음: [Chapter 14: 배치 처리와 리뷰 아키텍처](14_batch_review.md)

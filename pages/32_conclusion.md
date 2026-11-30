@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
+> 2026년 04월 05일 기준  
 > Claude Architect의 여정을 시작하며
 
-
 [← Chapter 31](31_final_checklist.md) | [목차](../TOC.md) | [부록 A: 용어 사전 →](A1_glossary.md)
-
----
 
 ## 이 책을 마치며
 
 이 책의 마지막 페이지에 도달했습니다.
 
 처음 Chapter 1에서 AI의 역사를 배우기 시작한 것부터, 에이전틱 루프의 `stop_reason`, 멀티에이전트 Hub-and-Spoke 아키텍처, CLAUDE.md 계층 구조, nullable 필드로 환각을 방지하는 방법까지 — 여기까지 온 것 자체가 대단한 일입니다.
-
----
 
 ## 당신이 배운 것
 
@@ -57,8 +52,6 @@ Domain 5: Context Management
 | "툴을 많이 줄수록 좋아" | "전문화된 에이전트로 분리하자" |
 | "고객이 화나면 에스컬레이션" | "감정이 아닌 명시적 기준으로 판단" |
 
----
-
 ## ARIA 프로젝트와 함께 한 여정
 
 이 책을 통해 우리는 ARIA(AI Research & Intelligent Assistant)를 함께 구축했습니다.
@@ -75,8 +68,6 @@ Chapter 17-22: 실전 시나리오 → 진짜 문제 해결사
 ```
 
 ARIA는 더 이상 단순한 챗봇이 아닙니다. 진정한 비즈니스 파트너가 되었습니다.
-
----
 
 ## 시험을 넘어서
 
@@ -101,8 +92,6 @@ Claude Certified Architect – Foundations는 시작점입니다.
 - 새로운 AI 패턴 연구 및 공유
 ```
 
----
-
 ## 앞으로의 Claude 생태계
 
 2026년 현재, Claude 생태계는 빠르게 발전하고 있습니다.
@@ -118,8 +107,6 @@ Claude Certified Architect – Foundations는 시작점입니다.
 - 툴 설명의 품질
 - 근본 원인 직접 해결
 
----
-
 ## 감사의 말
 
 이 여정에 함께해 주셔서 감사합니다.
@@ -128,8 +115,6 @@ Claude를 배우는 것은 단순히 API 사용법을 익히는 것이 아닙니
 "AI와 어떻게 협력할 것인가?" 에 대한 새로운 사고방식을 배우는 것입니다.
 
 당신은 이제 그 질문에 답할 준비가 되었습니다.
-
----
 
 ## 마지막 메시지
 
@@ -147,11 +132,7 @@ Claude를 배우는 것은 단순히 API 사용법을 익히는 것이 아닙니
 자신을 믿으세요.
 ```
 
----
-
-> 🏆 Claude Certified Architect – Foundations 합격을 응원합니다!
-
----
+> Claude Certified Architect – Foundations 합격을 응원합니다!
 
 ## 부록 목록
 
@@ -160,12 +141,8 @@ Claude를 배우는 것은 단순히 API 사용법을 익히는 것이 아닙니
 - [부록 A3: 참고 자료 모음](A3_resources.md)
 - [부록 A4: 코드 예제 모음](A4_code_examples.md)
 
----
-
 *이 책은 2026년 04월 05일 기준으로 작성되었습니다.*  
 *Claude Certified Architect – Foundations 시험 가이드를 기반으로 제작되었습니다.*
-
----
 
 ## 저자 연락처 및 커뮤니티
 
@@ -173,7 +150,7 @@ Claude를 배우는 것은 단순히 API 사용법을 익히는 것이 아닙니
 
 | 채널 | 링크 |
 |------|------|
-| 📧 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
-| 💬 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
+| 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
+| 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
 
-> 함께 공부하고, 함께 합격합시다. 여러분의 합격 소식을 기다리겠습니다! 🏆
+> 함께 공부하고, 함께 합격합시다. 여러분의 합격 소식을 기다리겠습니다!

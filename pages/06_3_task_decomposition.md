@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 두 가지 분해 전략
 
@@ -28,8 +26,6 @@ def report_pipeline(topic: str):
 - 각 단계가 이전 결과에 의존
 - 단계 수가 미리 알려진 경우
 
----
-
 ### 2. 동적 분해 (Dynamic Decomposition)
 
 ```python
@@ -50,9 +46,7 @@ COORDINATOR_PROMPT = """
 - 범위를 미리 알 수 없음
 - 유연한 대응이 필요함
 
----
-
-## ⭐ 범위 누락 주의 (시험 자주 출제)
+## 범위 누락 주의 (시험 자주 출제)
 
 ```
 ❌ 잘못된 분해 (너무 좁음):
@@ -69,8 +63,6 @@ COORDINATOR_PROMPT = """
 그 후 각 영역별 서브에이전트 스폰
 ```
 
----
-
 ## 분해 품질 체크리스트
 
 ```
@@ -82,6 +74,4 @@ COORDINATOR_PROMPT = """
 □ 서브에이전트 수가 적절한가? (너무 많으면 비효율)
 ```
 
----
-
-> 🔗 다음: [06.4 세션 관리와 fork_session](06_4_session_management.md)
+> 다음: [06.4 세션 관리와 fork_session](06_4_session_management.md)

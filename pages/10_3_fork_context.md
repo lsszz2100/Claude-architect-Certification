@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## context:fork 동작 방식
 
@@ -13,8 +11,6 @@ context: fork:
                               (세션 영향 없음)
                               결과만 반환 ↗
 ```
-
----
 
 ## 격리가 필요한 이유
 
@@ -31,9 +27,7 @@ context: fork
 현재 세션에는 결과 요약만 반환됩니다.
 ```
 
----
-
-## fork_session vs context:fork
+## `fork_session` vs context:fork
 
 ```
 fork_session (CLI):
@@ -45,8 +39,6 @@ context: fork (Skills frontmatter):
 - 결과만 현재 세션으로 반환
 - 세션 분기 없음
 ```
-
----
 
 ## 실전 예시: 테스트 생성
 
@@ -65,6 +57,4 @@ $ARGUMENTS 파일에 대한 포괄적인 테스트를 생성하세요.
 현재 편집 중인 코드에 영향을 주지 않습니다.
 ```
 
----
-
-> 🔗 다음: [Chapter 11: Plan Mode와 개발 워크플로우](11_plan_mode.md)
+> 다음: [Chapter 11: Plan Mode와 개발 워크플로우](11_plan_mode.md)

@@ -1,12 +1,8 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## Skills = 고급 슬래시 커맨드
 
 Skills는 YAML frontmatter로 동작을 세밀하게 제어할 수 있는 커맨드입니다.
-
----
 
 ## frontmatter 옵션 전체
 
@@ -20,8 +16,6 @@ argument-hint: "PR 번호 (필수)"         # 인수 안내
 
 $ARGUMENTS에 해당하는 PR을 분석하세요.
 ```
-
----
 
 ## context: fork 상세
 
@@ -40,8 +34,6 @@ context: fork:
 현재 세션과 상태를 공유해야 할 때
 ```
 
----
-
 ## allowed-tools 세밀 제어
 
 ```markdown
@@ -57,8 +49,6 @@ allowed-tools: Read, Write, Bash   # 쓰기 가능
 ---
 파일 생성 및 수정 가능
 ```
-
----
 
 ## 실전 Skills 예시
 
@@ -82,6 +72,4 @@ argument-hint: "감사할 디렉토리 (기본: src/)"
 결과를 심각도별로 분류하여 보고하세요.
 ```
 
----
-
-> 🔗 다음: [10.3 context:fork와 격리 실행](10_3_fork_context.md)
+> 다음: [10.3 context:fork와 격리 실행](10_3_fork_context.md)

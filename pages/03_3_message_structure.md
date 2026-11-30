@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 메시지 형식
 
@@ -17,8 +15,6 @@ messages = [
 - 항상 `user`로 시작
 - `user`와 `assistant`가 번갈아 등장
 - 마지막은 `user`
-
----
 
 ## 멀티턴 대화 구현
 
@@ -48,8 +44,6 @@ def multi_turn_chat():
         print(f"ARIA: {assistant_message}")
 ```
 
----
-
 ## 콘텐츠 블록 (Content Blocks)
 
 ```python
@@ -77,9 +71,7 @@ message = client.messages.create(
 )
 ```
 
----
-
-## tool_result 메시지
+## `tool_result` 메시지
 
 툴 실행 결과를 messages에 추가하는 방법:
 
@@ -97,6 +89,4 @@ messages.append({
 })
 ```
 
----
-
-> 🔗 다음: [Chapter 04: 에이전틱 시스템의 이해](04_agentic_intro.md)
+> 다음: [Chapter 04: 에이전틱 시스템의 이해](04_agentic_intro.md)

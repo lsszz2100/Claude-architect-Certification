@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 빈출 주제
-
----
+> 2026년 04월 05일 기준  
+> 시험 빈출 주제
 
 ## Hooks 개요
 
@@ -20,8 +18,6 @@ PostToolUse Hook    ← 여기서 결과 변환/정규화
     ↓
 Claude (결과로 다음 결정)
 ```
-
----
 
 ## PostToolUse Hook — 결과 정규화
 
@@ -52,8 +48,6 @@ def post_tool_use_hook(tool_name: str, raw_result: dict) -> dict:
     
     return raw_result
 ```
-
----
 
 ## PreToolUse Hook — 정책 강제
 
@@ -92,8 +86,6 @@ def pre_tool_use_hook(tool_name: str, tool_input: dict) -> dict | None:
     return None  # 실행 허용
 ```
 
----
-
 ## Hooks 등록
 
 ```python
@@ -125,8 +117,6 @@ class AgentWithHooks:
         return result
 ```
 
----
-
 ## 핵심 정리
 
 | Hook | 실행 시점 | 주요 용도 |
@@ -134,6 +124,4 @@ class AgentWithHooks:
 | PreToolUse | 툴 실행 전 | 차단, 정책 강제, 입력 검증 |
 | PostToolUse | 툴 실행 후 | 결과 정규화, 형식 변환, 데이터 보강 |
 
----
-
-> 🔗 다음: [06.3 태스크 분해 전략](06_3_task_decomposition.md)
+> 다음: [06.3 태스크 분해 전략](06_3_task_decomposition.md)

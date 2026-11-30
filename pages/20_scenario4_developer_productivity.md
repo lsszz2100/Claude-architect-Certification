@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 4 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 4 해설
 
 [← Chapter 19](19_scenario3_multi_agent.md) | [목차](../TOC.md) | [Chapter 21: 시나리오 5 →](21_scenario5_cicd.md)
-
----
 
 ## 시나리오 개요
 
 > 당신은 내부 개발자 도구 팀에 있습니다.
 > Claude를 사용하여 개발자의 일상적인 작업(코드 리뷰, 버그 분석, 문서화)을 자동화합니다.
 > 여러 개발자 도구와 통합된 MCP 서버 기반 시스템을 설계합니다.
-
----
 
 ## 핵심 아키텍처: 툴 배분 전략
 
@@ -53,8 +48,6 @@ CI/CD 에이전트: 4-5개 툴
 20개+   ██         매우 낮음
 ```
 
----
-
 ## MCP 서버 설계
 
 ### 코드 리뷰 MCP 서버
@@ -86,7 +79,6 @@ server = MCPServer("code-review-tools")
 async def analyze_code_quality(file_path: str, checks: list[str]):
     """코드 품질 분석 구현"""
     pass
-
 
 @tool(
     name="scan_security_vulnerabilities",
@@ -136,8 +128,6 @@ async def scan_security_vulnerabilities(file_path: str, scan_depth: str = "quick
 }
 ```
 
----
-
 ## 내장 툴 최적 활용
 
 ### 툴 선택 기준
@@ -172,8 +162,6 @@ async def scan_security_vulnerabilities(file_path: str, scan_depth: str = "quick
 # 5. 새 파일 생성 (테스트 파일)
 # Write: 새 파일 작성
 ```
-
----
 
 ## Hooks를 활용한 자동화
 
@@ -213,7 +201,6 @@ def normalize_code_output(tool_name: str, tool_result: dict) -> dict:
     
     return tool_result
 
-
 # stdin으로 툴 결과 받기
 tool_event = json.loads(sys.stdin.read())
 normalized = normalize_code_output(
@@ -252,8 +239,6 @@ def enforce_policy(tool_name: str, tool_input: dict) -> bool:
     return True
 ```
 
----
-
 ## 에러 처리 전략
 
 ### 구조화된 에러 응답
@@ -289,8 +274,6 @@ def get_error_response(error_type: str, context: dict) -> dict:
         }
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q: 툴 배분 결정
@@ -306,8 +289,6 @@ D) 더 강력한 모델(Opus)으로 교체
 
 정답: C — 너무 많은 툴(18개)은 선택 신뢰도 저하. 전문화된 에이전트로 분리하여 툴 수 줄이기
 
----
-
 ### Q: Grep vs Glob 선택
 
 상황: 특정 import 문(`import anthropic`)을 사용하는 모든 Python 파일을 찾고 싶습니다.
@@ -321,9 +302,7 @@ D) Bash (find + grep)
 
 정답: B — 파일 내용에서 패턴 검색 = Grep. Glob은 파일 경로 패턴으로 찾을 때 사용
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 | 개념 | 핵심 내용 |
 |------|---------|
@@ -334,6 +313,4 @@ D) Bash (find + grep)
 | 내장 툴 | Grep(내용), Glob(경로), Read, Edit, Write |
 | 에러 분류 | transient(재시도 가능) vs others(불가) |
 
----
-
-> 🔗 다음 챕터: [시나리오 5 — CI/CD 통합](21_scenario5_cicd.md)
+> 다음 챕터: [시나리오 5 — CI/CD 통합](21_scenario5_cicd.md)

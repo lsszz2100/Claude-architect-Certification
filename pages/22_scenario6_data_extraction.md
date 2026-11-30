@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 6 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 6 해설
 
 [← Chapter 21](21_scenario5_cicd.md) | [목차](../TOC.md) | [Chapter 23: 샘플 문제 Q1~Q4 →](23_sample_q1_4.md)
-
----
 
 ## 시나리오 개요
 
 > 당신은 비정형 문서(이메일, PDF, 스캔 문서)에서 구조화된 데이터를 추출하는 시스템을 구축합니다.
 > 다양한 형식의 문서에서 일관된 데이터를 추출해야 합니다.
 > 추출 정확도와 환각(hallucination) 방지가 핵심 과제입니다.
-
----
 
 ## 핵심 과제: 환각 방지
 
@@ -37,7 +32,6 @@ BAD_SCHEMA = {
     "required": ["invoice_number", "vendor_name", "total_amount", "tax_rate", "discount_code"]
 }
 # 문제: tax_rate나 discount_code가 없으면 LLM이 값을 만들어냄 (환각)
-
 
 # ✅ 올바른 스키마: nullable 필드 사용
 GOOD_SCHEMA = {
@@ -66,11 +60,9 @@ GOOD_SCHEMA = {
 }
 ```
 
----
-
 ## 구조화된 출력 구현
 
-### tool_use 기반 추출
+### `tool_use` 기반 추출
 
 ```python
 EXTRACTION_TOOLS = [
@@ -88,7 +80,6 @@ EXTRACTION_TOOLS = [
         "input_schema": GOOD_SCHEMA
     }
 ]
-
 
 def extract_data_from_document(document_text: str) -> dict:
     """문서에서 데이터 추출 with tool_use"""
@@ -155,7 +146,6 @@ def extract_with_validation(document_text: str, max_retries: int = 3) -> dict:
         "errors": last_error
     }
 
-
 def validate_extraction(data: dict) -> list[str]:
     """추출된 데이터 유효성 검사"""
     
@@ -185,8 +175,6 @@ def validate_extraction(data: dict) -> list[str]:
     
     return errors
 ```
-
----
 
 ## 다양한 문서 형식 처리
 
@@ -227,7 +215,6 @@ Total Amount: $850""",
     }
 ]
 
-
 def build_extraction_prompt(document: str) -> str:
     """Few-shot 예시가 포함된 추출 프롬프트"""
     
@@ -245,8 +232,6 @@ def build_extraction_prompt(document: str) -> str:
 새 문서:
 {document}"""
 ```
-
----
 
 ## 빈 결과 vs 접근 실패 구분
 
@@ -287,8 +272,6 @@ def process_document_result(raw_result: dict) -> dict:
         }
 ```
 
----
-
 ## 멀티패스 추출
 
 ```python
@@ -326,8 +309,6 @@ def multipass_extraction(documents: list[str]) -> dict:
     }
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q: 환각 방지
@@ -343,8 +324,6 @@ D) 추출 후 항상 세율이 합리적인지 검증
 
 정답: B — nullable 타입 + 명확한 null 사용 지시 → 환각 방지. (A는 확률적 준수만, C는 스키마 불완전)
 
----
-
 ### Q: 재시도 유효성
 
 상황: 데이터 추출 후 유효성 검사에서 날짜 형식 오류가 발견됩니다. 이 오류는 재시도로 수정 가능한가요?
@@ -358,11 +337,9 @@ D) permission (재시도 불가) - 접근 권한
 
 정답: B — validation 오류는 일반적으로 재시도 불가이지만, 여기서는 LLM이 형식을 수정하여 재시도 가능. 컨텍스트에 따라 판단 필요.
 
-> 💡 시험 팁: 데이터 추출에서 유효성 오류는 피드백을 주고 재시도하는 것이 일반적 패턴
+> 시험 팁: 데이터 추출에서 유효성 오류는 피드백을 주고 재시도하는 것이 일반적 패턴
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 | 개념 | 핵심 내용 |
 |------|---------|
@@ -373,6 +350,4 @@ D) permission (재시도 불가) - 접근 권한
 | 멀티패스 | 개별 분석 → 크로스파일 통합 |
 | Few-shot | 다양한 형식 처리 (2-4개 예시) |
 
----
-
-> 🔗 다음 챕터: [샘플 문제 해설 Q1~Q4](23_sample_q1_4.md)
+> 다음 챕터: [샘플 문제 해설 Q1~Q4](23_sample_q1_4.md)

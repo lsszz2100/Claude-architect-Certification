@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 빈출 주제
-
----
+> 2026년 04월 05일 기준  
+> 시험 빈출 주제
 
 ## 병렬 실행의 핵심
 
@@ -15,9 +13,7 @@ A → B → C        A ┐
 
 병렬 실행 방법: 코디네이터의 단일 응답에서 여러 Task를 동시에 호출
 
----
-
-## ⭐ 핵심 구현 패턴
+## 핵심 구현 패턴
 
 ```python
 # 코디네이터가 한 번의 응답에서 여러 Task 호출 = 병렬 실행
@@ -33,8 +29,6 @@ COORDINATOR_PROMPT = """
 모든 Task를 한 번에 호출하여 병렬로 실행하세요.
 """
 ```
-
----
 
 ## Python에서 병렬 실행 처리
 
@@ -54,7 +48,6 @@ def execute_subagent(task_description: str, context: dict) -> str:
     )
     return response.content[0].text
 
-
 def run_parallel_agents(tasks: list[dict]) -> list[str]:
     """여러 에이전트 병렬 실행"""
     
@@ -68,8 +61,6 @@ def run_parallel_agents(tasks: list[dict]) -> list[str]:
     
     return results
 ```
-
----
 
 ## 병렬 실행 결과 처리
 
@@ -88,6 +79,4 @@ for future, tool_id in zip(futures, tool_ids):
 messages.append({"role": "user", "content": tool_results})
 ```
 
----
-
-> 🔗 다음: [Chapter 06: 워크플로우 설계](06_workflow_design.md)
+> 다음: [Chapter 06: 워크플로우 설계](06_workflow_design.md)

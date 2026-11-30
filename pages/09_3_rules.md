@@ -1,14 +1,10 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 빈출 — YAML frontmatter 형식 암기
-
----
+> 2026년 04월 05일 기준  
+> 시험 빈출 — YAML frontmatter 형식 암기
 
 ## .claude/rules/ 개요
 
 CLAUDE.md는 전체 프로젝트에 적용되지만,
 `.claude/rules/`는 특정 파일 유형에만 조건부 적용됩니다.
-
----
 
 ## YAML 파일 형식
 
@@ -57,18 +53,14 @@ Terraform 규칙:
 - plan 전 항상 fmt 실행
 ```
 
----
-
 ## CLAUDE.md vs .claude/rules/
 
 | 항목 | CLAUDE.md | .claude/rules/ |
 |------|----------|----------------|
 | 적용 범위 | 전체 프로젝트 | 특정 파일 유형만 |
-| 조건부 적용 | ❌ | ✅ (glob 패턴) |
+| 조건부 적용 | X | O (glob 패턴) |
 | 형식 | Markdown | YAML + Markdown |
 | 사용 목적 | 일반 가이드라인 | 파일 유형별 규칙 |
-
----
 
 ## Glob 패턴 예시
 
@@ -80,6 +72,4 @@ Terraform 규칙:
 "docs/**/*.{md,mdx}"   — docs 아래 md/mdx
 ```
 
----
-
-> 🔗 다음: [Chapter 10: 커스텀 커맨드와 Skills](10_commands_skills.md)
+> 다음: [Chapter 10: 커스텀 커맨드와 Skills](10_commands_skills.md)

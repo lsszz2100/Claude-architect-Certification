@@ -1,14 +1,11 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 4 — Batch API 50% 비용 절감, 차단/비차단 구분
-
+> 2026년 04월 05일 기준  
+> Domain 4 — Batch API 50% 비용 절감, 차단/비차단 구분
 
 [← Chapter 13](13_structured_output.md) | [목차](../TOC.md) | [Chapter 15: 컨텍스트 관리 →](15_context_management.md)
 
----
-
 ## 14.1 Message Batches API
 
-> 🎯 시험 핵심: Batch API는 비차단 워크플로우에만 적합
+> 시험 핵심: Batch API는 비차단 워크플로우에만 적합
 
 ### Batch API 특성
 
@@ -95,7 +92,6 @@ def batch_process_invoices(invoices: list[dict]) -> dict:
     
     return results
 
-
 def calculate_batch_schedule(sla_hours: int, batch_max_hours: int = 24) -> int:
     """SLA를 맞추기 위한 배치 제출 주기 계산"""
     # 예: SLA 30시간, 배치 최대 24시간
@@ -108,11 +104,9 @@ interval = calculate_batch_schedule(sla_hours=30)
 print(f"배치 제출 주기: {interval}시간")  # → 6시간
 ```
 
----
-
 ## 14.2 멀티패스 리뷰 설계
 
-> 🎯 시험 출제: 자기 리뷰의 한계, 독립 인스턴스가 더 효과적
+> 시험 출제: 자기 리뷰의 한계, 독립 인스턴스가 더 효과적
 
 ### 자기 리뷰의 한계
 
@@ -164,7 +158,6 @@ def review_large_pr(pr_files: list[str]) -> dict:
         "integration_issues": integration_issues,
         "summary": generate_summary(all_issues)
     }
-
 
 def analyze_cross_file_issues(files: list, individual_results: dict) -> list:
     """크로스파일 데이터 흐름 분석"""
@@ -234,9 +227,7 @@ def review_with_confidence(code: str) -> dict:
     }
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - Batch API: 50% 비용 절감, 최대 24시간, SLA 없음 → 비차단 작업만
 - 차단 워크플로우(pre-merge 체크)는 실시간 API 필수
@@ -244,6 +235,4 @@ def review_with_confidence(code: str) -> dict:
 - 14파일 PR → 파일별 로컬 분석 + 크로스파일 통합 분석 (2패스)
 - 신뢰도 점수로 인간 리뷰 우선순위 설정
 
----
-
-> 🔗 다음 챕터: [컨텍스트 관리 전략](15_context_management.md)
+> 다음 챕터: [컨텍스트 관리 전략](15_context_management.md)

@@ -1,30 +1,28 @@
-> 📅 2026년 04월 05일 기준  
-> 📚 공식 자료 및 추가 학습 자료 모음
-
+> 2026년 04월 05일 기준  
+> 공식 자료 및 추가 학습 자료 모음
 
 [← 부록 B](A2_cheatsheet.md) | [목차](../TOC.md) | [부록 D: 코드 모음 →](A4_code_examples.md)
-
----
 
 ## 공식 Anthropic 자료
 
 ### 시험 관련
+
 - 시험 등록: https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
 - 공식 강의 (13개 무료): https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request
 - 연습 문제: http://claudecertifications.com
 
 ### 개발 문서
+
 - API 문서: https://docs.anthropic.com
 - Claude Code 문서: https://docs.anthropic.com/claude-code
 - MCP 문서: https://modelcontextprotocol.io
 
 ### 실습 코드
+
 - Anthropic Cookbook: https://github.com/anthropics/anthropic-cookbook
   - 에이전트 패턴
   - MCP 예제
   - 프롬프트 엔지니어링 가이드
-
----
 
 ## 도메인별 핵심 학습 자료
 
@@ -77,8 +75,6 @@
 - 에스컬레이션 기준 프롬프트 작성
 - 상충 정보 처리 패턴
 
----
-
 ## 추천 학습 순서
 
 ```
@@ -87,8 +83,6 @@
 3단계 (고급): Claude Code + 프롬프트 엔지니어링 (3주)
 4단계 (실전): 시나리오 실습 + 문제 풀이 (4주)
 ```
-
----
 
 ## 실습 환경 설정
 
@@ -103,14 +97,10 @@ npm install -g @anthropic-ai/claude-code
 export ANTHROPIC_API_KEY="sk-ant-..."
 ```
 
----
-
 ## 커뮤니티 및 지원
 
 - Anthropic 공식 Discord: 개발자 커뮤니티
 - GitHub Issues: https://github.com/anthropics/claude-code/issues
 - Stack Overflow: claude-api 태그
 
----
-
-> 🔗 관련: [부록 D: 실습 코드 모음](A4_code_examples.md)
+> 관련: [부록 D: 실습 코드 모음](A4_code_examples.md)

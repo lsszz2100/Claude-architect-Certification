@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 에이전틱 루프 흐름
 
@@ -19,8 +17,6 @@ stop_reason 확인
                         ↓
                     (반복)
 ```
-
----
 
 ## 완전한 에이전틱 루프 구현
 
@@ -82,8 +78,6 @@ def run_agent(user_message: str, tools: list) -> str:
     return "예기치 않은 종료"
 ```
 
----
-
 ## 안전장치 추가
 
 ```python
@@ -107,6 +101,4 @@ def run_agent_safe(user_message: str, tools: list, max_iterations: int = 50):
         print(f"⚠️ 최대 반복 횟수({max_iterations}) 도달")
 ```
 
----
-
-> 🔗 다음: [04.3 stop_reason 이해하기](04_3_stop_reason.md)
+> 다음: [04.3 stop_reason 이해하기](04_3_stop_reason.md)

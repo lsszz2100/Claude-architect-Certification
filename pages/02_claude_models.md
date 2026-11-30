@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 시험 출제 포인트: 모델 선택 기준, 컨텍스트 창 이해
-
+> 2026년 04월 05일 기준  
+> 시험 출제 포인트: 모델 선택 기준, 컨텍스트 창 이해
 
 [← Chapter 01](01_ai_llm_world.md) | [목차](../TOC.md) | [Chapter 03: Claude API 첫걸음 →](03_api_basics.md)
-
----
 
 ## 02.1 최신 Claude 모델 현황
 
@@ -18,9 +15,7 @@
 | Claude Sonnet 04.6 | `claude-sonnet-4-6` | 1M tokens | 64k | 빠름 | $3 / $15 (MTok) |
 | Claude Haiku 04.5 | `claude-haiku-4-5-20251001` | 200k tokens | 64k | 가장 빠름 | $1 / $5 (MTok) |
 
-> 💡 MTok = 100만 토큰 기준 가격
-
----
+> MTok = 100만 토큰 기준 가격
 
 ## 02.2 Opus, Sonnet, Haiku — 언제 무엇을 쓸까?
 
@@ -60,8 +55,6 @@ data_extractor = claude_haiku_4_5  # 정형 데이터 추출
 synthesizer = claude_sonnet_4_6  # 최종 보고서 생성
 ```
 
----
-
 ## 02.3 컨텍스트 윈도우와 토큰 이해
 
 ### 토큰이란?
@@ -90,9 +83,9 @@ Claude Opus/Sonnet 04.6의 1M 토큰 컨텍스트 창은 혁신적입니다:
 | 전체 소설 분석 | 200K~500K |
 | 대규모 법률 문서 검토 | 500K~1M |
 
-### ⚠️ Lost-in-the-Middle 효과
+### Lost-in-the-Middle 효과
 
-> 🎯 시험 출제 포인트!
+> 시험 출제 포인트!
 
 컨텍스트가 길어질수록 중간 부분의 정보를 놓치는 현상이 발생합니다.
 
@@ -107,8 +100,6 @@ Claude Opus/Sonnet 04.6의 1M 토큰 컨텍스트 창은 혁신적입니다:
 - 섹션 헤더로 명확히 구분
 - 핵심 사실은 별도 "facts block"으로 관리
 
----
-
 ## 02.4 모델 배포 플랫폼
 
 Claude는 세 가지 플랫폼에서 사용 가능합니다:
@@ -119,9 +110,7 @@ Claude는 세 가지 플랫폼에서 사용 가능합니다:
 | AWS Bedrock | AWS 인프라 통합 | AWS 기반 엔터프라이즈 |
 | Google Vertex AI | GCP 인프라 통합 | GCP 기반 엔터프라이즈 |
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - Opus: 복잡한 추론, 멀티에이전트 코디네이터
 - Sonnet: 프로덕션 워크로드, 속도-품질 균형
@@ -129,6 +118,4 @@ Claude는 세 가지 플랫폼에서 사용 가능합니다:
 - 1M 토큰 = 책 약 1,500페이지 처리 가능
 - Lost-in-the-Middle: 긴 컨텍스트에서 중간 정보가 누락될 수 있음
 
----
-
-> 🔗 다음 챕터: [Claude API 첫걸음](03_api_basics.md)
+> 다음 챕터: [Claude API 첫걸음](03_api_basics.md)

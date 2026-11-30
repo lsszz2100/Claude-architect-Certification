@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 컨텍스트 전달 패턴
 
@@ -52,8 +50,6 @@ def spawn_with_user_context(context: dict, task: str) -> str:
     return response.content[0].text
 ```
 
----
-
 ## 컨텍스트 요약 전달
 
 긴 컨텍스트를 서브에이전트에 전달할 때:
@@ -73,9 +69,7 @@ def create_context_summary(full_context: dict) -> str:
     return json.dumps(summary, ensure_ascii=False)
 ```
 
----
-
-## ❌ 자주 하는 실수
+## X 자주 하는 실수
 
 ```
 실수: "서브에이전트가 알아서 이해하겠지"
@@ -87,6 +81,4 @@ def create_context_summary(full_context: dict) -> str:
 ✅ 올바른 방법: 모든 필요 정보를 Task 호출 시 명시적으로 전달
 ```
 
----
-
-> 🔗 다음: [05.4 병렬 서브에이전트 실행](05_4_parallel_execution.md)
+> 다음: [05.4 병렬 서브에이전트 실행](05_4_parallel_execution.md)

@@ -1,9 +1,6 @@
-> 📅 최종 업데이트: 2026년 04월 05일
-
+> 최종 업데이트: 2026년 04월 05일
 
 [목차](../TOC.md) | [AI 업무 자동화 비서란? →](00_popular_topic.md)
-
----
 
 ## 이 책의 구성 원칙
 
@@ -17,42 +14,28 @@
 
 *2026년 11월 기준입니다. Foundations 등급은 60문항 120분, 응시료 125달러, 유효 기간 12개월이며 영어와 일본어로 제공됩니다.*
 
----
-
 ## 독자 수준별 권장 경로
 
-### 🟢 완전 초보자 (AI/프로그래밍 처음)
+### 완전 초보자 (AI/프로그래밍 처음)
+
 ```
 Part 1 (기초) → Part 2 일부 → Part 7 시나리오 → Part 8 문제 → Part 9 전략
 ```
 - Part 1을 충분히 읽고 API 호출을 직접 해보세요
 - 개념을 100% 이해하려 하지 말고, 흐름을 파악하는 데 집중하세요
 
-### 🟡 개발 경험 있는 입문자
+### 개발 경험 있는 입문자
+
 ```
 Part 1 빠르게 → Part 2~6 전체 → Part 7 → Part 8 → Part 9
 ```
 - API 섹션은 빠르게 넘기고 에이전트 설계에 집중하세요
 
-### 🔴 경력 개발자 / 빠른 합격 목표
+### 경력 개발자 / 빠른 합격 목표
+
 ```
 Part 9 전략 먼저 → Part 2~6 도메인 순서대로 → Part 8 문제 풀이 → 부록 치트시트
 ```
-
----
-
-## 아이콘 가이드
-
-| 아이콘 | 의미 |
-|--------|------|
-| 💡 | 핵심 개념 설명 |
-| ⚠️ | 자주 틀리는 함정 |
-| 🎯 | 시험 출제 포인트 |
-| 💻 | 실습 코드 |
-| 📝 | 요약 정리 |
-| 🔗 | 참고 링크 |
-
----
 
 ## 실습 환경 준비
 
@@ -69,8 +52,6 @@ Part 9 전략 먼저 → Part 2~6 도메인 순서대로 → Part 8 문제 풀�
    export ANTHROPIC_API_KEY="your-api-key-here"
    ```
 
----
-
 ## 시험 응시 안내
 
 Claude Certified Architect – Foundations 시험에 관한 기본 정보입니다.
@@ -83,8 +64,6 @@ Claude Certified Architect – Foundations 시험에 관한 기본 정보입니�
 | 시나리오 수 | 6개 중 4개 랜덤 출제 |
 | 응시 등록 | [응시 신청 페이지](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) |
 
----
-
 ## 학습 자료 출처
 
 이 책은 다음 공식 자료를 기반으로 작성되었습니다:
@@ -95,11 +74,7 @@ Claude Certified Architect – Foundations 시험에 관한 기본 정보입니�
 - MCP 공식 문서: https://modelcontextprotocol.io
 - Claude Certifications: https://claudecertifications.com
 
----
-
-> 📌 중요: 이 책의 모든 코드와 개념은 2026년 04월 05일 기준으로 검증되었습니다. Claude API는 지속적으로 업데이트되므로, 최신 변경사항은 공식 문서를 함께 참고하세요.
-
----
+> 중요: 이 책의 모든 코드와 개념은 2026년 04월 05일 기준으로 검증되었습니다. Claude API는 지속적으로 업데이트되므로, 최신 변경사항은 공식 문서를 함께 참고하세요.
 
 ## 저자 연락처 및 커뮤니티
 
@@ -107,7 +82,7 @@ Claude Certified Architect – Foundations 시험에 관한 기본 정보입니�
 
 | 채널 | 링크 |
 |------|------|
-| 📧 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
-| 💬 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
+| 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
+| 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
 
 > AI 관련 최신 정보, 시험 후기, 학습 자료를 함께 공유하는 공간입니다. 많은 참여 바랍니다!

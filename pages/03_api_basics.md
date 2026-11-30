@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 💻 실습 중심 챕터
-
+> 2026년 04월 05일 기준  
+> 실습 중심 챕터
 
 [← Chapter 02](02_claude_models.md) | [목차](../TOC.md) | [Chapter 04: 에이전틱 시스템 →](04_agentic_intro.md)
-
----
 
 ## 03.1 API 키 발급과 환경 설정
 
@@ -37,10 +34,8 @@ $env:ANTHROPIC_API_KEY="sk-ant-..."
 ANTHROPIC_API_KEY=sk-ant-...
 ```
 
-> ⚠️ 절대 API 키를 코드에 직접 하드코딩하지 마세요!  
+> 절대 API 키를 코드에 직접 하드코딩하지 마세요!  
 > Git에 커밋되면 공개될 수 있습니다.
-
----
 
 ## 03.2 첫 번째 API 호출
 
@@ -85,8 +80,6 @@ print(message.usage)        # 토큰 사용량
 print(f"입력 토큰: {message.usage.input_tokens}")
 print(f"출력 토큰: {message.usage.output_tokens}")
 ```
-
----
 
 ## 03.3 메시지 구조 이해하기
 
@@ -169,19 +162,17 @@ def aria_chat():
 aria_chat()
 ```
 
----
-
 ## 03.4 API 파라미터
 
 | 파라미터 | 필수 | 설명 | 예시 |
 |---------|------|------|------|
-| `model` | ✅ | 사용할 Claude 모델 | `"claude-sonnet-4-6"` |
-| `max_tokens` | ✅ | 최대 출력 토큰 수 | `1024` |
-| `messages` | ✅ | 대화 히스토리 | `[{"role": "user", ...}]` |
-| `system` | ❌ | 시스템 프롬프트 | `"당신은 전문 비서입니다"` |
-| `temperature` | ❌ | 창의성 (0~1) | `0.7` |
-| `tools` | ❌ | 사용 가능한 툴 목록 | `[{...}]` |
-| `tool_choice` | ❌ | 툴 선택 방식 | `"auto"` |
+| `model` | O | 사용할 Claude 모델 | `"claude-sonnet-4-6"` |
+| `max_tokens` | O | 최대 출력 토큰 수 | `1024` |
+| `messages` | O | 대화 히스토리 | `[{"role": "user", ...}]` |
+| `system` | X | 시스템 프롬프트 | `"당신은 전문 비서입니다"` |
+| `temperature` | X | 창의성 (0~1) | `0.7` |
+| `tools` | X | 사용 가능한 툴 목록 | `[{...}]` |
+| `tool_choice` | X | 툴 선택 방식 | `"auto"` |
 
 ### temperature 가이드
 
@@ -192,15 +183,11 @@ temperature = 0.7  → 균형 (일반적인 작업)
 temperature = 1.0  → 창의적, 다양한 답변 (브레인스토밍에 적합)
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - API 키는 환경 변수로 관리 (절대 하드코딩 금지)
 - `messages` 배열로 대화 히스토리 관리
 - `stop_reason`: `"end_turn"` (정상 완료) / `"tool_use"` (툴 호출 필요)
 - `temperature 0`: 일관된 결과 / `temperature 높을수록`: 창의적
 
----
-
-> 🔗 다음 챕터: [에이전틱 시스템의 이해](04_agentic_intro.md)
+> 다음 챕터: [에이전틱 시스템의 이해](04_agentic_intro.md)

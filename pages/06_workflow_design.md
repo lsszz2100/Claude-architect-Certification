@@ -1,14 +1,11 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 프로그래밍적 강제 vs 프롬프트 지시 — 시험 핵심
-
+> 2026년 04월 05일 기준  
+> 프로그래밍적 강제 vs 프롬프트 지시 — 시험 핵심
 
 [← Chapter 05](05_multi_agent.md) | [목차](../TOC.md) | [Chapter 07: 툴 설계 →](07_tool_design.md)
 
----
-
 ## 06.1 프로그래밍적 강제 vs 프롬프트 지시
 
-> 🎯 시험 최빈출 개념 — 반드시 이해
+> 시험 최빈출 개념 — 반드시 이해
 
 ### 핵심 원칙
 
@@ -68,11 +65,9 @@ class RefundWorkflow:
         # ... 기타 툴
 ```
 
----
-
 ## 06.2 Agent SDK Hooks
 
-> 🎯 시험 출제: PostToolUse 훅 패턴
+> 시험 출제: PostToolUse 훅 패턴
 
 ### 훅이란?
 
@@ -121,7 +116,6 @@ def post_tool_use_hook(tool_name: str, tool_result: dict) -> dict:
     
     return tool_result
 
-
 def pre_tool_use_hook(tool_name: str, tool_input: dict):
     """
     PreToolUse 훅: 비즈니스 규칙 강제
@@ -147,8 +141,6 @@ def pre_tool_use_hook(tool_name: str, tool_input: dict):
 ├── YES → 훅 사용 (결정론적 보장)
 └── NO  → 프롬프트 지시로 충분
 ```
-
----
 
 ## 06.3 태스크 분해 전략
 
@@ -195,9 +187,7 @@ def add_tests_to_legacy_codebase():
     return execute_test_plan(test_plan)
 ```
 
----
-
-## 06.4 세션 관리와 fork_session
+## 06.4 세션 관리와 `fork_session`
 
 ### 세션 재개 (--resume)
 
@@ -224,7 +214,7 @@ resume_context = """
 """
 ```
 
-### fork_session 활용
+### `fork_session` 활용
 
 ```python
 # 공유 분석 기준점에서 독립 브랜치 생성
@@ -244,9 +234,7 @@ approach_b = explore_refactoring_approach_b(fork_session_b)
 compare_approaches(approach_a, approach_b)
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 프로그래밍적 강제 > 프롬프트 지시: 금융, 법규 등 critical 비즈니스 규칙
 - PostToolUse 훅: 이기종 데이터 형식 정규화 (Unix ts → ISO 8601)
@@ -255,6 +243,4 @@ compare_approaches(approach_a, approach_b)
 - 동적 분해: 발견에 기반한 적응적 작업
 - fork_session: 공통 기준점에서 독립 탐색
 
----
-
-> 🔗 다음 챕터: [효과적인 툴 설계](07_tool_design.md)
+> 다음 챕터: [효과적인 툴 설계](07_tool_design.md)

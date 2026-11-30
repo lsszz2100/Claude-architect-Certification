@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — 특성 암기 필수
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — 특성 암기 필수
 
 ## Batch API 핵심 특성
 
@@ -11,8 +9,6 @@
 SLA: 없음 (지연 허용)
 최대 배치 크기: 요청당 최대 10,000개
 ```
-
----
 
 ## 언제 Batch API를 사용하는가?
 
@@ -28,8 +24,6 @@ SLA: 없음 (지연 허용)
 - 실시간 고객 지원
 - 사용자가 대기하는 작업
 ```
-
----
 
 ## 구현
 
@@ -66,8 +60,6 @@ for result in client.messages.batches.results(batch.id):
         print(f"{result.custom_id}: {result.result.message.content[0].text}")
 ```
 
----
-
 ## Batch API vs 실시간 비교
 
 | 항목 | Batch API | 실시간 API |
@@ -76,8 +68,6 @@ for result in client.messages.batches.results(batch.id):
 | 응답 시간 | 최대 24시간 | 수 초 |
 | SLA | 없음 | 있음 |
 | 용도 | 비차단, 대량 | 실시간 |
-
----
 
 ## 야간 자동화 패턴
 
@@ -93,6 +83,4 @@ def nightly_analysis():
 schedule.every().day.at("00:00").do(nightly_analysis)
 ```
 
----
-
-> 🔗 다음: [14.2 멀티패스 리뷰 설계](14_2_multi_pass.md)
+> 다음: [14.2 멀티패스 리뷰 설계](14_2_multi_pass.md)

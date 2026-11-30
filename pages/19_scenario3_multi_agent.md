@@ -1,18 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 3 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 3 해설
 
 [← Chapter 18](18_scenario2_code_generation.md) | [목차](../TOC.md) | [Chapter 20: 시나리오 4 →](20_scenario4_developer_productivity.md)
-
----
 
 ## 시나리오 개요
 
 > 당신은 Claude Agent SDK를 사용하여 멀티에이전트 연구 시스템을 구축하고 있습니다.
 > 시스템은 복잡한 비즈니스 주제를 분석하고 심층 보고서를 생성합니다.
 > 여러 서브에이전트가 병렬로 연구를 수행하고, 코디네이터가 통합합니다.
-
----
 
 ## 아키텍처 설계
 
@@ -122,7 +117,6 @@ def run_subagent(task_description: str, context: dict) -> str:
     
     return response.content[0].text
 
-
 def run_subagents_parallel(tool_calls: list) -> list:
     """모든 서브에이전트를 병렬로 실행"""
     
@@ -152,8 +146,6 @@ def run_subagents_parallel(tool_calls: list) -> list:
     
     return results
 ```
-
----
 
 ## 태스크 분해 전략
 
@@ -191,7 +183,6 @@ def prompt_chaining_approach(topic: str):
     report = integrate_and_edit(sections)
     return report
 
-
 # 동적 분해: LLM이 판단, 적응적
 # 언제: 주제 복잡도나 범위가 미리 알 수 없을 때
 
@@ -205,8 +196,6 @@ DYNAMIC_DECOMPOSITION_PROMPT = """
 판단: 이 주제에 필요한 분석 영역은 무엇인가요?
 """
 ```
-
----
 
 ## 컨텍스트 전달 패턴
 
@@ -237,8 +226,6 @@ def spawn_subagent_with_context(coordinator_context: dict, task: str) -> str:
     
     return response.content[0].text
 ```
-
----
 
 ## 결과 통합 패턴
 
@@ -273,8 +260,6 @@ def integrate_research_results(subagent_results: list[dict]) -> str:
     return response.content[0].text
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q: 서브에이전트 컨텍스트 문제
@@ -290,8 +275,6 @@ D) 공유 데이터베이스에 컨텍스트 저장
 
 정답: B — 서브에이전트 컨텍스트 자동 상속 없음, 명시적 전달 필수
 
----
-
 ### Q: 태스크 분해 범위 문제
 
 상황: "글로벌 반도체 공급망 분석"을 요청받았습니다. 코디네이터가 3개 서브에이전트를 스폰했지만, 최종 보고서에서 동남아시아 공급망이 완전히 누락되었습니다.
@@ -305,9 +288,7 @@ D) 병렬 실행 중 레이스 컨디션
 
 정답: B — 코디네이터 태스크 분해가 좁으면 범위 누락. 분해 단계에서 전체 범위 검토 필수
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 | 개념 | 핵심 내용 |
 |------|---------|
@@ -318,6 +299,4 @@ D) 병렬 실행 중 레이스 컨디션
 | 프롬프트 체이닝 | 순차, 고정 워크플로우 |
 | 동적 분해 | LLM이 판단, 미지의 범위 |
 
----
-
-> 🔗 다음 챕터: [시나리오 4 — 개발자 생산성 도구](20_scenario4_developer_productivity.md)
+> 다음 챕터: [시나리오 4 — 개발자 생산성 도구](20_scenario4_developer_productivity.md)

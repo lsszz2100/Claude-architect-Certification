@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — 계층 우선순위 암기 필수
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — 계층 우선순위 암기 필수
 
 ## CLAUDE.md 계층
 
@@ -17,11 +15,10 @@ src/CLAUDE.md                ← 서브디렉토리
 src/components/CLAUDE.md     ← 더 구체적인 디렉토리 (가장 높음)
 ```
 
----
-
 ## 각 수준의 역할
 
 ### 사용자 수준 (~/.claude/CLAUDE.md)
+
 ```markdown
 # 내 개인 설정
 
@@ -35,6 +32,7 @@ src/components/CLAUDE.md     ← 더 구체적인 디렉토리 (가장 높음)
 팀 공유 안 됨 — 개인 기기에만 존재
 
 ### 프로젝트 수준 (.claude/CLAUDE.md)
+
 ```markdown
 # 프로젝트 전체 가이드라인
 
@@ -52,8 +50,6 @@ src/components/CLAUDE.md     ← 더 구체적인 디렉토리 (가장 높음)
 
 팀 공유 — 버전 관리
 
----
-
 ## @import 문법
 
 ```markdown
@@ -65,8 +61,6 @@ src/components/CLAUDE.md     ← 더 구체적인 디렉토리 (가장 높음)
 
 서브 CLAUDE.md 파일을 루트에서 참조 가능
 
----
-
 ## 우선순위 실제 예시
 
 ```
@@ -77,6 +71,4 @@ frontend/CLAUDE.md: "들여쓰기: 2 스페이스"
 → backend/ 파일 작업 시: 4 스페이스 적용
 ```
 
----
-
-> 🔗 다음: [09.3 .claude/rules/ 조건부 규칙](09_3_rules.md)
+> 다음: [09.3 .claude/rules/ 조건부 규칙](09_3_rules.md)

@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 모델 비교표
 
@@ -9,8 +7,6 @@
 | claude-opus-4-6 | 1M 토큰 | $5/1M | $25/1M | 가장 강력, 복잡한 추론 |
 | claude-sonnet-4-6 | 1M 토큰 | $3/1M | $15/1M | 균형, 일반 작업 최적 |
 | claude-haiku-4-5 | 200K 토큰 | $1/1M | $5/1M | 빠름, 비용 효율 |
-
----
 
 ## 모델 선택 기준
 
@@ -53,8 +49,6 @@ model = "claude-haiku-4-5-20251001"
 - 실시간 응답이 필요한 가벼운 작업
 ```
 
----
-
 ## 비용 최적화 전략
 
 ```python
@@ -70,8 +64,6 @@ def select_model(task_complexity: str) -> str:
     return model_map.get(task_complexity, "claude-sonnet-4-6")
 ```
 
----
-
 ## 시험 팁
 
 모델 ID 정확히 외우기:
@@ -79,6 +71,4 @@ def select_model(task_complexity: str) -> str:
 - `claude-sonnet-4-6`
 - `claude-haiku-4-5-20251001`
 
----
-
-> 🔗 다음: [02.2 컨텍스트 윈도우와 토큰 이해](02_2_context_tokens.md)
+> 다음: [02.2 컨텍스트 윈도우와 토큰 이해](02_2_context_tokens.md)

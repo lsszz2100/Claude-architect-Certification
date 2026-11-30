@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — -p 플래그와 --output-format json
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — -p 플래그와 --output-format json
 
 ## CI/CD 핵심 플래그
 
@@ -15,8 +13,6 @@ claude -p "분석" --output-format json
 # 스키마 강제 JSON
 claude -p "분석" --output-format json --json-schema '...'
 ```
-
----
 
 ## 완전한 GitHub Actions 예시
 
@@ -49,8 +45,6 @@ jobs:
           wc -l | xargs -I{} test {} -eq 0
 ```
 
----
-
 ## -p 플래그가 없으면?
 
 ```
@@ -61,8 +55,6 @@ claude "코드 분석"      ← 대화형 모드 시작
 claude -p "코드 분석"   ← 단일 실행 후 종료
                           파이프라인에 적합
 ```
-
----
 
 ## 출력 처리
 
@@ -84,6 +76,4 @@ analysis = run_claude_analysis("보안 취약점 분석")
 critical_issues = [i for i in analysis["issues"] if i["severity"] == "critical"]
 ```
 
----
-
-> 🔗 다음: [Chapter 12: 프롬프트 엔지니어링 기초](12_prompt_basics.md)
+> 다음: [Chapter 12: 프롬프트 엔지니어링 기초](12_prompt_basics.md)

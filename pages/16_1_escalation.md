@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — 에스컬레이션 기준 암기
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — 에스컬레이션 기준 암기
 
 ## 에스컬레이션 기준 (암기 필수!)
 
@@ -33,8 +31,6 @@
 - 처리에 시간이 걸릴 것 같을 때
 ```
 
----
-
 ## 잘못된 에스컬레이션 설계
 
 ```python
@@ -48,8 +44,6 @@ def should_escalate(message: str) -> bool:
 if confidence_score < 0.6:
     escalate()  # ← 이것도 잘못됨
 ```
-
----
 
 ## 올바른 에스컬레이션 설계
 
@@ -81,8 +75,6 @@ def should_escalate(message: str, context: dict) -> tuple[bool, str]:
     return False, ""
 ```
 
----
-
 ## 구조화된 핸드오프
 
 ```python
@@ -101,6 +93,4 @@ def escalate(customer_id: str, reason: str, context: dict) -> dict:
     }
 ```
 
----
-
-> 🔗 다음: [16.2 에러 전파 전략](16_2_error_propagation.md)
+> 다음: [16.2 에러 전파 전략](16_2_error_propagation.md)

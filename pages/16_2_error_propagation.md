@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 구조화된 에러 컨텍스트
 
@@ -24,8 +22,6 @@ return {
 }
 ```
 
----
-
 ## 에러 전파 체인
 
 ```
@@ -37,8 +33,6 @@ return {
 3. 재시도 가능 여부 판단
 4. 대안 제안
 ```
-
----
 
 ## 멀티에이전트에서 에러 처리
 
@@ -69,8 +63,6 @@ def handle_subagent_error(error: dict, partial_results: list) -> dict:
         return escalate_to_human(error)
 ```
 
----
-
 ## 에러 컨텍스트 보존
 
 ```
@@ -86,6 +78,4 @@ def handle_subagent_error(error: dict, partial_results: list) -> dict:
 - 데이터베이스 연결 문자열
 ```
 
----
-
-> 🔗 다음: [16.3 대규모 코드베이스 탐색](16_3_large_codebase.md)
+> 다음: [16.3 대규모 코드베이스 탐색](16_3_large_codebase.md)

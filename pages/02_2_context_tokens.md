@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 컨텍스트 윈도우란?
 
@@ -13,8 +11,6 @@
 │  프롬프트 │  (이전 메시지들)  │            │
 └──────────────────────────────────────────┘
 ```
-
----
 
 ## 토큰 계산
 
@@ -34,8 +30,6 @@ response = client.messages.count_tokens(
 
 print(f"토큰 수: {response.input_tokens}")
 ```
-
----
 
 ## Lost-in-the-Middle 효과
 
@@ -63,8 +57,6 @@ SYSTEM_PROMPT = """
 """
 ```
 
----
-
 ## 컨텍스트 한계 관리
 
 ```python
@@ -81,6 +73,4 @@ def trim_context(messages: list, max_tokens: int = 900_000) -> list:
     return messages
 ```
 
----
-
-> 🔗 다음: [Chapter 03: Claude API 첫걸음](03_api_basics.md)
+> 다음: [Chapter 03: Claude API 첫걸음](03_api_basics.md)

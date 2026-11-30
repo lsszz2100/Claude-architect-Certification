@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## AI의 세 가지 파도
 
@@ -34,8 +32,6 @@
 
 대표 사건: 2017년 "Attention Is All You Need" 논문 — 트랜스포머 탄생
 
----
-
 ## AI 발전의 핵심 동인
 
 ```
@@ -46,8 +42,6 @@
                     현대 LLM
 ```
 
----
-
 ## Claude가 태어난 배경
 
 Anthropic은 2021년 OpenAI 출신 연구자들이 설립했습니다.
@@ -57,6 +51,4 @@ Constitutional AI(CAI) 방법론으로 Claude를 훈련:
 - 원칙 기반 학습
 - 자기 비판과 수정
 
----
-
-> 🔗 다음: [01.2 Large Language Model이란?](01_2_what_is_llm.md)
+> 다음: [01.2 Large Language Model이란?](01_2_what_is_llm.md)

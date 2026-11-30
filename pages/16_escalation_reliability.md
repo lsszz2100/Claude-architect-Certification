@@ -1,14 +1,11 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 5 — 언제 에스컬레이션하는가?
-
+> 2026년 04월 05일 기준  
+> Domain 5 — 언제 에스컬레이션하는가?
 
 [← Chapter 15](15_context_management.md) | [목차](../TOC.md) | [Chapter 17: 시나리오 1 →](17_scenario1_customer_support.md)
 
----
-
 ## 16.1 에스컬레이션 패턴 설계
 
-> 🎯 시험 핵심: 명시적 기준 + few-shot이 가장 효과적
+> 시험 핵심: 명시적 기준 + few-shot이 가장 효과적
 
 ### 올바른 에스컬레이션 트리거
 
@@ -92,8 +89,6 @@ def handle_customer_lookup(name: str, results: list) -> dict:
         }
 ```
 
----
-
 ## 16.2 에러 전파 전략
 
 ### 구조화된 에러 컨텍스트
@@ -126,8 +121,6 @@ def web_search_agent(query: str):
             "message": "웹 검색 타임아웃. 검색어 수정 또는 재시도 고려"
         }
 ```
-
----
 
 ## 16.3 대규모 코드베이스 탐색
 
@@ -169,8 +162,6 @@ def explore_with_scratchpad(codebase_path: str):
 # → Claude가 현재까지의 대화를 압축하여 컨텍스트 확보
 ```
 
----
-
 ## 16.4 정보 출처 보존
 
 ### 클레임-소스 매핑
@@ -191,7 +182,6 @@ def require_source_attribution(agent_output: dict) -> bool:
                 return False
     
     return True
-
 
 # 서브에이전트에 요구할 출력 구조
 structured_finding_schema = {
@@ -232,9 +222,7 @@ report_section = """
 """
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 에스컬레이션 기준: 명시적 요청, 정책 공백, 진전 불가 → 즉시 에스컬레이션
 - 감정, 자신감 점수, 복잡도만으로는 에스컬레이션하지 말 것
@@ -243,6 +231,4 @@ report_section = """
 - 스크래치패드: 긴 세션에서 컨텍스트 저하 방지
 - 상충 정보: 임의 선택 대신 두 수치 모두 출처와 함께 보존
 
----
-
-> 🔗 다음 챕터: [시나리오 1 — 고객 지원 에이전트](17_scenario1_customer_support.md)
+> 다음 챕터: [시나리오 1 — 고객 지원 에이전트](17_scenario1_customer_support.md)

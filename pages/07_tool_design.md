@@ -1,14 +1,11 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 2: 18% — 툴 설명이 핵심
-
+> 2026년 04월 05일 기준  
+> Domain 2: 18% — 툴 설명이 핵심
 
 [← Chapter 06](06_workflow_design.md) | [목차](../TOC.md) | [Chapter 08: MCP →](08_mcp.md)
 
----
-
 ## 07.1 툴 설명(Description)의 중요성
 
-> 🎯 시험 최빈출: "툴 설명이 LLM의 툴 선택에서 1차적 메커니즘"
+> 시험 최빈출: "툴 설명이 LLM의 툴 선택에서 1차적 메커니즘"
 
 ### 왜 툴 설명이 중요한가?
 
@@ -94,8 +91,6 @@ tools = [
 ]
 ```
 
----
-
 ## 07.2 툴 경계 설정과 분리
 
 ### 제네릭 툴 분리 원칙
@@ -141,20 +136,18 @@ tools = [
 # analyze_document → extract_document_data (문서 특화)
 ```
 
----
-
 ## 07.3 구조화된 에러 응답 설계
 
-> 🎯 시험 출제: isError 플래그, errorCategory
+> 시험 출제: isError 플래그, errorCategory
 
 ### 에러 분류 체계
 
 | 에러 종류 | 예시 | 재시도 가능? |
 |----------|------|------------|
-| `transient` | 타임아웃, 서버 일시 장애 | ✅ 예 |
-| `validation` | 잘못된 입력 형식 | ❌ 아니오 (수정 필요) |
-| `business` | 정책 위반, 한도 초과 | ❌ 아니오 |
-| `permission` | 권한 없음 | ❌ 아니오 |
+| `transient` | 타임아웃, 서버 일시 장애 | O 예 |
+| `validation` | 잘못된 입력 형식 | X 아니오 (수정 필요) |
+| `business` | 정책 위반, 한도 초과 | X 아니오 |
+| `permission` | 권한 없음 | X 아니오 |
 
 ### 구조화된 에러 응답 구현
 
@@ -204,7 +197,7 @@ def process_refund(customer_id: str, amount: float, reason: str):
         }
 ```
 
-### ⚠️ 빈 결과 vs 액세스 실패 구분
+### 빈 결과 vs 액세스 실패 구분
 
 ```python
 # ❌ 잘못된 예: 빈 결과와 오류를 같이 처리
@@ -234,9 +227,7 @@ def search_orders(customer_id: str):
         }
 ```
 
----
-
-## 07.4 tool_choice 사용법
+## 07.4 `tool_choice` 사용법
 
 ```python
 # auto: Claude가 자율적으로 선택 (기본값)
@@ -267,9 +258,7 @@ response = client.messages.create(
 )
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 툴 설명은 LLM의 툴 선택 핵심 메커니즘 → 상세하고 명확하게 작성
 - 제네릭 툴 → 목적별 전용 툴로 분리
@@ -277,6 +266,4 @@ response = client.messages.create(
 - 빈 결과와 액세스 실패는 반드시 구분
 - `tool_choice`: `"auto"` / `"any"` / 강제 지정
 
----
-
-> 🔗 다음 챕터: [Model Context Protocol (MCP)](08_mcp.md)
+> 다음 챕터: [Model Context Protocol (MCP)](08_mcp.md)

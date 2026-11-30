@@ -1,7 +1,5 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — 자기 리뷰 vs 독립 인스턴스
-
----
+> 2026년 04월 05일 기준  
+> 시험 핵심 — 자기 리뷰 vs 독립 인스턴스
 
 ## 자기 리뷰의 한계
 
@@ -17,8 +15,6 @@ Claude A: 코드 작성
 Claude B: (새 세션, 다른 관점) 리뷰
 → 다른 관점으로 실수 발견
 ```
-
----
 
 ## 멀티패스 리뷰 구조
 
@@ -47,8 +43,6 @@ def multipass_review(files: list[str]) -> dict:
     }
 ```
 
----
-
 ## 독립 인스턴스 구현
 
 ```python
@@ -73,8 +67,6 @@ def independent_review(code: str) -> str:
     return response.content[0].text
 ```
 
----
-
 ## 시험 핵심 정리
 
 ```
@@ -87,6 +79,4 @@ def independent_review(code: str) -> str:
 독립 인스턴스 = 새 세션, 새 컨텍스트
 ```
 
----
-
-> 🔗 다음: [Chapter 15: 컨텍스트 관리 전략](15_context_management.md)
+> 다음: [Chapter 15: 컨텍스트 관리 전략](15_context_management.md)

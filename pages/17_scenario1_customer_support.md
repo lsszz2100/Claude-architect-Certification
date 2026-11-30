@@ -1,10 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 실제 시험 시나리오 1 해설
-
+> 2026년 04월 05일 기준  
+> 실제 시험 시나리오 1 해설
 
 [← Chapter 16](16_escalation_reliability.md) | [목차](../TOC.md) | [Chapter 18: 시나리오 2 →](18_scenario2_code_generation.md)
-
----
 
 ## 시나리오 개요
 
@@ -12,8 +9,6 @@
 > 에이전트는 반품, 청구 분쟁, 계정 이슈 등 모호한 요청을 처리합니다.
 > 백엔드에는 MCP 툴 4개가 있습니다: `get_customer`, `lookup_order`, `process_refund`, `escalate_to_human`
 > 목표: 80%+ 첫 접촉 해결율 (first-contact resolution)
-
----
 
 ## 핵심 아키텍처 결정
 
@@ -188,11 +183,10 @@ class CustomerSupportWorkflow:
                 messages.append({"role": "user", "content": tool_results})
 ```
 
----
-
 ## 시나리오 기반 예상 문제
 
 ### Q1: 고객 확인 건너뜀 문제
+
 상황: 12%의 케이스에서 에이전트가 `get_customer`를 건너뛰고 `lookup_order`를 직접 호출합니다.
 
 최선의 해결책은?
@@ -204,9 +198,7 @@ D) 요청 유형에 따라 적절한 툴만 활성화하는 라우터 구현
 
 정답: B — 금융 거래에서 LLM 확률적 준수는 불충분. 프로그래밍적 강제만이 보장 가능.
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 고객 지원 에이전트: get_customer → lookup_order → process_refund 순서
 - 순서 강제는 프롬프트가 아닌 프로그래밍적 게이트로
@@ -214,6 +206,4 @@ D) 요청 유형에 따라 적절한 툴만 활성화하는 라우터 구현
 - 에스컬레이션 시 구조화된 핸드오프 요약 필수
 - 다중 고객 매칭 시 추가 식별자 요청
 
----
-
-> 🔗 다음 챕터: [시나리오 2 — Claude Code로 코드 생성](18_scenario2_code_generation.md)
+> 다음 챕터: [시나리오 2 — Claude Code로 코드 생성](18_scenario2_code_generation.md)

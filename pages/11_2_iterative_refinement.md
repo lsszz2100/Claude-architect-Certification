@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## 반복 개선 패턴
 
@@ -9,8 +7,6 @@
 ```
 초안 → 검토 → 수정 → 검토 → 최종화
 ```
-
----
 
 ## 독립 인스턴스 리뷰
 
@@ -25,8 +21,6 @@ Claude A: 코드 생성
 Claude B: (별도 세션에서) 리뷰
 → 다른 관점으로 실수 발견
 ```
-
----
 
 ## 멀티패스 접근법
 
@@ -47,8 +41,6 @@ cross_file_issues = analyze_cross_file_dependencies(
 final_report = integrate_results(local_issues, cross_file_issues)
 ```
 
----
-
 ## 단계적 구현 전략
 
 ```
@@ -64,8 +56,6 @@ final_report = integrate_results(local_issues, cross_file_issues)
     ↓ 리뷰
 완료
 ```
-
----
 
 ## 피드백 루프
 
@@ -88,6 +78,4 @@ def iterative_improvement(initial_code: str) -> str:
     return code
 ```
 
----
-
-> 🔗 다음: [11.3 CI/CD 파이프라인 통합](11_3_cicd.md)
+> 다음: [11.3 CI/CD 파이프라인 통합](11_3_cicd.md)

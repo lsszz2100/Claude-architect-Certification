@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## API 키 발급
 
@@ -8,8 +6,6 @@
 2. 계정 생성 또는 로그인
 3. API Keys 메뉴 → Create Key
 4. 생성된 키 안전하게 보관 (다시 표시 안 됨!)
-
----
 
 ## 환경 설정
 
@@ -51,8 +47,6 @@ const client = new Anthropic({
 });
 ```
 
----
-
 ## 보안 주의사항
 
 ```
@@ -66,8 +60,6 @@ const client = new Anthropic({
 - .env 파일 + .gitignore
 - 시크릿 매니저 (AWS Secrets, HashiCorp Vault)
 ```
-
----
 
 ## CI/CD에서 API 키 관리
 
@@ -86,6 +78,4 @@ MCP .mcp.json에서:
 }
 ```
 
----
-
-> 🔗 다음: [03.2 첫 번째 API 호출](03_2_first_call.md)
+> 다음: [03.2 첫 번째 API 호출](03_2_first_call.md)

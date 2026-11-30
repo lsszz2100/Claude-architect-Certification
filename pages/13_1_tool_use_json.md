@@ -1,9 +1,7 @@
-> 📅 2026년 04월 05일 기준  
-> ⭐ 시험 핵심 — tool_use가 보장하는 것 vs 않는 것
+> 2026년 04월 05일 기준  
+> 시험 핵심 — tool_use가 보장하는 것 vs 않는 것
 
----
-
-## tool_use로 구조화된 출력
+## `tool_use`로 구조화된 출력
 
 ```python
 # tool_use 사용 시 JSON 구문 오류 API 수준에서 제거
@@ -30,9 +28,7 @@ response = client.messages.create(
 data = response.content[0].input
 ```
 
----
-
-## tool_use가 보장하는 것
+## `tool_use`가 보장하는 것
 
 ```
 ✅ JSON 구문 오류 없음
@@ -46,9 +42,7 @@ data = response.content[0].input
 → 이는 별도 검증 필요!
 ```
 
----
-
-## 일반 텍스트 응답 vs tool_use
+## 일반 텍스트 응답 vs `tool_use`
 
 ```python
 # 일반 텍스트 응답 — JSON 추출 불안정
@@ -68,8 +62,6 @@ tool_result = {
 }
 ```
 
----
-
 ## 스키마 설계 팁
 
 ```python
@@ -88,6 +80,4 @@ tool_result = {
 }
 ```
 
----
-
-> 🔗 다음: [13.2 스키마 설계 원칙](13_2_schema_design.md)
+> 다음: [13.2 스키마 설계 원칙](13_2_schema_design.md)

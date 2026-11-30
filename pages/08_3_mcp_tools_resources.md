@@ -1,6 +1,4 @@
-> 📅 2026년 04월 05일 기준
-
----
+> 2026년 04월 05일 기준
 
 ## Tools vs Resources
 
@@ -18,8 +16,6 @@ Resources:
 - database://users/123    → 데이터베이스 레코드
 - config://settings       → 설정 값
 ```
-
----
 
 ## MCP Tool 정의
 
@@ -50,8 +46,6 @@ async def search_github_issues(query: str, state: str = "open", labels: list = N
     pass
 ```
 
----
-
 ## MCP Resource 정의
 
 ```python
@@ -69,8 +63,6 @@ async def get_user(user_id: str) -> dict:
     return await db.fetch_user(user_id)
 ```
 
----
-
 ## 좋은 MCP Tool 설계 원칙
 
 ```
@@ -81,6 +73,4 @@ async def get_user(user_id: str) -> dict:
 5. 안전성: 읽기/쓰기 명확히 구분
 ```
 
----
-
-> 🔗 다음: [08.4 내장 툴 선택 기준](08_4_builtin_tools.md)
+> 다음: [08.4 내장 툴 선택 기준](08_4_builtin_tools.md)

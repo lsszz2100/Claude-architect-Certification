@@ -1,16 +1,13 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 4 — tool_use가 가장 신뢰할 수 있는 방법
-
+> 2026년 04월 05일 기준  
+> Domain 4 — tool_use가 가장 신뢰할 수 있는 방법
 
 [← Chapter 12](12_prompt_basics.md) | [목차](../TOC.md) | [Chapter 14: 배치 처리 →](14_batch_review.md)
 
----
+## 13.1 `tool_use`와 JSON 스키마
 
-## 13.1 tool_use와 JSON 스키마
+> 시험 핵심: tool_use = 구문 오류 제거, 의미 오류는 별도 검증
 
-> 🎯 시험 핵심: tool_use = 구문 오류 제거, 의미 오류는 별도 검증
-
-### 왜 tool_use로 구조화 출력을?
+### 왜 `tool_use`로 구조화 출력을?
 
 ```python
 # ❌ 방법 1: 텍스트 응답에서 JSON 파싱 (신뢰할 수 없음)
@@ -25,7 +22,7 @@ response = "다음 JSON으로 추출했습니다:\n```json\n{...}\n```"
 # → JSON 구문 오류 자동 제거
 ```
 
-### tool_use로 구조화 출력 구현
+### `tool_use`로 구조화 출력 구현
 
 ```python
 import anthropic
@@ -96,8 +93,6 @@ def extract_invoice(invoice_text: str) -> dict:
     return None
 ```
 
----
-
 ## 13.2 스키마 설계 원칙
 
 ### 1. Nullable 필드 활용
@@ -143,13 +138,11 @@ system_prompt = """
 """
 ```
 
----
-
 ## 13.3 검증과 재시도 루프
 
 ### 의미적 검증 (Semantic Validation)
 
-> ⚠️ tool_use는 구문 오류를 제거하지만, 의미 오류는 별도 검증 필요
+> tool_use는 구문 오류를 제거하지만, 의미 오류는 별도 검증 필요
 
 ```python
 def validate_invoice_data(data: dict) -> list[str]:
@@ -170,7 +163,6 @@ def validate_invoice_data(data: dict) -> list[str]:
             errors.append("발행일이 지불기한보다 늦습니다")
     
     return errors
-
 
 def extract_with_retry(invoice_text: str, max_retries: int = 2) -> dict:
     """검증 실패 시 오류 피드백과 함께 재시도"""
@@ -220,7 +212,6 @@ def extract_with_retry(invoice_text: str, max_retries: int = 2) -> dict:
     
     return result  # 최선의 결과 반환
 
-
 def is_retry_useful(error: str, document: str) -> bool:
     """재시도가 도움이 될지 판단"""
     
@@ -235,9 +226,7 @@ def is_retry_useful(error: str, document: str) -> bool:
     return True
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - tool_use: JSON 구문 오류 제거 → 가장 신뢰할 수 있는 구조화 출력
 - nullable 필드: 없을 수 있는 정보에 null 허용 (환각 방지)
@@ -245,6 +234,4 @@ def is_retry_useful(error: str, document: str) -> bool:
 - tool_use는 구문 오류만 제거, 의미적 오류(합계 불일치 등)는 별도 검증 필요
 - 재시도: 형식 오류는 유효, 정보 자체 부재는 무효
 
----
-
-> 🔗 다음 챕터: [배치 처리와 리뷰 아키텍처](14_batch_review.md)
+> 다음 챕터: [배치 처리와 리뷰 아키텍처](14_batch_review.md)

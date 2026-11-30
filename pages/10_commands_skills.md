@@ -1,21 +1,18 @@
-> 📅 2026년 04월 05일 기준  
-> 🎯 Domain 3 — 프로젝트 vs 사용자 범위 구분
-
+> 2026년 04월 05일 기준  
+> Domain 3 — 프로젝트 vs 사용자 범위 구분
 
 [← Chapter 09](09_claude_code.md) | [목차](../TOC.md) | [Chapter 11: Plan Mode →](11_plan_mode.md)
 
----
-
 ## 10.1 슬래시 커맨드 만들기
 
-> 🎯 시험 출제: .claude/commands/ vs ~/.claude/commands/
+> 시험 출제: .claude/commands/ vs ~/.claude/commands/
 
 ### 범위 구분
 
 | 위치 | 공유 | 용도 |
 |------|------|------|
-| `.claude/commands/` | ✅ 팀 전체 (버전 관리) | 팀 표준 워크플로우 |
-| `~/.claude/commands/` | ❌ 개인만 | 개인 선호 워크플로우 |
+| `.claude/commands/` | O 팀 전체 (버전 관리) | 팀 표준 워크플로우 |
+| `~/.claude/commands/` | X 개인만 | 개인 선호 워크플로우 |
 
 ### 팀 공유 커맨드 만들기
 
@@ -65,8 +62,6 @@ claude /review
 - 최대 10개의 주요 이슈만 보고
 ```
 
----
-
 ## 10.2 Skills 시스템 심화
 
 ### Skills vs Commands 차이
@@ -74,9 +69,9 @@ claude /review
 | 특성 | Commands | Skills |
 |------|----------|--------|
 | 파일 위치 | `.claude/commands/*.md` | `.claude/skills/*.md` |
-| 격리 실행 | ❌ 기본 없음 | ✅ `context: fork` 옵션 |
-| 도구 제한 | ❌ 없음 | ✅ `allowed-tools` 옵션 |
-| 인자 힌트 | ❌ 없음 | ✅ `argument-hint` 옵션 |
+| 격리 실행 | X 기본 없음 | O `context: fork` 옵션 |
+| 도구 제한 | X 없음 | O `allowed-tools` 옵션 |
+| 인자 힌트 | X 없음 | O `argument-hint` 옵션 |
 | 용도 | 단순 워크플로우 | 복잡한 격리 작업 |
 
 ### SKILL.md 구조
@@ -108,11 +103,9 @@ argument-hint: "분석할 디렉토리 경로 (기본: 현재 디렉토리)"
 결과는 간결한 요약으로만 반환하세요 (컨텍스트 오염 방지).
 ```
 
----
-
 ## 10.3 context:fork와 격리 실행
 
-> 🎯 시험 출제: context:fork의 목적
+> 시험 출제: context:fork의 목적
 
 ### context:fork가 필요한 경우
 
@@ -177,8 +170,6 @@ claude /deploy-checker
 # → "배포 환경을 입력해주세요: development/staging/production"
 ```
 
----
-
 ## 10.4 Skills vs CLAUDE.md 선택 기준
 
 ```
@@ -189,9 +180,7 @@ Skills = 필요할 때만 호출하는 특정 작업
          (코드베이스 분석, PR 리뷰, 배포 체크 등)
 ```
 
----
-
-## 📝 챕터 요약
+## 챕터 요약
 
 - 팀 커맨드: `.claude/commands/` (버전 관리 공유)
 - 개인 커맨드: `~/.claude/commands/`
@@ -200,6 +189,4 @@ Skills = 필요할 때만 호출하는 특정 작업
 - `argument-hint`: 인자 없이 호출 시 안내 메시지
 - CLAUDE.md = 항상 적용 / Skills = 온디맨드
 
----
-
-> 🔗 다음 챕터: [Plan Mode와 개발 워크플로우](11_plan_mode.md)
+> 다음 챕터: [Plan Mode와 개발 워크플로우](11_plan_mode.md)
