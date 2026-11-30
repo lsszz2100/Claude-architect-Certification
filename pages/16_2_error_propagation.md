@@ -73,7 +73,7 @@ def handle_subagent_error(error: dict, partial_results: list) -> dict:
 - 재시도 가능 여부 (isRetryable)
 - 대안 방법 (suggestedAlternatives)
 
-- 포함하면 안 되는 것:
+포함하면 안 되는 것:
 - 스택 트레이스 전체 (민감한 내부 정보)
 - 데이터베이스 연결 문자열
 ```

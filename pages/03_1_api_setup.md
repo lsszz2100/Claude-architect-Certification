@@ -50,12 +50,12 @@ const client = new Anthropic({
 ## 보안 주의사항
 
 ```
-- 절대 하지 말 것:
+절대 하지 말 것:
 - API 키를 코드에 직접 작성
 - API 키를 Git에 커밋
 - API 키를 로그에 출력
 
-- 올바른 방법:
+올바른 방법:
 - 환경 변수 사용
 - .env 파일 + .gitignore
 - 시크릿 매니저 (AWS Secrets, HashiCorp Vault)
