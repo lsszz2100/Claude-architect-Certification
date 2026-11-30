@@ -35,7 +35,7 @@ elif response.stop_reason == "stop_sequence":
     handle_stop_sequence(response)
 ```
 
-## X 절대 하면 안 되는 패턴
+## 절대 하면 안 되는 패턴
 
 ```python
 # ❌ 텍스트로 종료 판단

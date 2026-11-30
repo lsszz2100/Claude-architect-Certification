@@ -69,7 +69,7 @@ def create_context_summary(full_context: dict) -> str:
     return json.dumps(summary, ensure_ascii=False)
 ```
 
-## X 자주 하는 실수
+## 자주 하는 실수
 
 ```
 실수: "서브에이전트가 알아서 이해하겠지"

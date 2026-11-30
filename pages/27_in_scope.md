@@ -10,7 +10,7 @@ Claude Certified Architect – Foundations 시험은 다음 5개 도메인을 �
 
 ## Domain 1: Agentic Architecture (27%)
 
-### O 반드시 알아야 할 주제
+### 반드시 알아야 할 주제
 
 #### 에이전틱 루프
 
@@ -51,7 +51,7 @@ Claude Certified Architect – Foundations 시험은 다음 5개 도메인을 �
 
 ## Domain 2: Tool Design & MCP (18%)
 
-### O 반드시 알아야 할 주제
+### 반드시 알아야 할 주제
 
 #### 툴 설명 설계
 
@@ -96,7 +96,7 @@ Claude Certified Architect – Foundations 시험은 다음 5개 도메인을 �
 
 ## Domain 3: Claude Code (20%)
 
-### O 반드시 알아야 할 주제
+### 반드시 알아야 할 주제
 
 #### CLAUDE.md 계층
 
@@ -146,7 +146,7 @@ Skills frontmatter:
 
 ## Domain 4: Prompt Engineering (20%)
 
-### O 반드시 알아야 할 주제
+### 반드시 알아야 할 주제
 
 #### 명시적 기준 설계
 
@@ -180,7 +180,7 @@ Skills frontmatter:
 
 ## Domain 5: Context Management (15%)
 
-### O 반드시 알아야 할 주제
+### 반드시 알아야 할 주제
 
 #### Lost-in-the-Middle
 
