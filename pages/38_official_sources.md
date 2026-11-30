@@ -10,7 +10,7 @@
 | Prompting best practices | 기법 전체 | [platform.claude.com](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) |
 | Success criteria & evaluations | 평가 설계 | [platform.claude.com](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) |
 | Models overview | 모델·가격·컨텍스트 | [platform.claude.com](https://platform.claude.com/docs/en/models/overview) |
-| Claude Code — Model configuration | 모델 별칭·effort | https://code.claude.com/docs/en/model-config |
+| Claude Code — Model configuration | 모델 별칭·effort | [code.claude.com](https://code.claude.com/docs/en/model-config) |
 
 ## 시험 정보 정리(공식 아님, 날짜 확인용)
 
