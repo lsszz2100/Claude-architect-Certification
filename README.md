@@ -1,25 +1,19 @@
 # Claude Architect 자격증 준비 가이드
 
-<p align="center">
-  <img src="assets/cover.png" alt="Claude Certified Architect 자격증 준비 가이드 표지" width="300">
-</p>
+![Claude Certified Architect 자격증 준비 가이드 표지](assets/cover.png)
 
-<p align="center">초급자부터 합격까지 — 실무 중심으로 정리한 학습서</p>
+초급자부터 합격까지 — 실무 중심으로 정리한 학습서
 
----
+바로 시작하기
 
-## 바로 시작하기
+이 책은 TOC.md(목차)를 통해 순서대로 읽도록 설계되어 있습니다.
 
-> 이 책은 TOC.md(목차)를 통해 순서대로 읽도록 설계되어 있습니다.
+[목차 바로가기 →](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)
 
-**[목차 바로가기 →](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)**
-
-또는 첫 페이지부터 읽기:  
+또는 첫 페이지부터 읽기:
 [이 책을 읽는 방법 →](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/pages/00_how_to_read.md)
 
----
-
-## 이 책에 대하여
+이 책에 대하여
 
 이 책은 Claude Certified Architect – Foundations 자격증 취득을 목표로 하는 모든 분들을 위해 쓰여졌습니다.
 
@@ -27,53 +21,39 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 
 이 책은 단순히 시험을 통과하기 위한 암기 자료가 아닙니다. 실제 프로덕션 환경에서 Claude를 활용하는 방법, 멀티에이전트 시스템을 설계하는 원리, MCP를 통해 외부 세계와 연결하는 기술을 처음부터 차근차근 이해할 수 있도록 설계했습니다.
 
----
+시험 핵심 정보
 
-## 시험 핵심 정보
+- 자격증명 — Claude Certified Architect – Foundations
+- 문제 형식 — 객관식 + 복수 선택 (문항마다 몇 개를 고르는지 표시, 오답 감점 없음)
+- 합격 점수 — 720 / 1000 (scaled score)
+- 응시료 — 125달러 (파트너 등급별 최대 50% 할인)
+- 유효 기간 — 12개월
+- 응시 자격 — Claude Partner Network 소속 조직 구성원 (회사 도메인 이메일 필요)
+- 문항 수·시간 — 60문항 / 120분 (총 좌석 시간 약 135분)
+- 시나리오 수 — 6개 중 4개 랜덤 출제
+- 응시 등록 — [Anthropic Partner Academy CCAR-F 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) (Claude Partner Network 소속·회사 이메일 필요)
 
-| 항목 | 내용 |
-|------|------|
-| 자격증명 | Claude Certified Architect – Foundations |
-| 문제 형식 | 객관식 + 복수 선택 (문항마다 몇 개를 고르는지 표시, 오답 감점 없음) |
-| 합격 점수 | 720 / 1000 (scaled score) |
-| 응시료 | 125달러 (파트너 등급별 최대 50% 할인) |
-| 유효 기간 | 12개월 |
-| 응시 자격 | Claude Partner Network 소속 조직 구성원 (회사 도메인 이메일 필요) |
-| 문항 수·시간 | 60문항 / 120분 (총 좌석 시간 약 135분) |
-| 시나리오 수 | 6개 중 4개 랜덤 출제 |
-| 응시 등록 | [Anthropic Partner Academy CCAR-F 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) (Claude Partner Network 소속·회사 이메일 필요) |
+책의 구성
 
----
-
-## 책의 구성
-
-| Part | 내용 | 챕터 |
-|------|------|------|
-| Part 1 | 기초 — Claude와 AI 이해 | Chapter 01~03 |
-| Part 2 | Domain 1: Agentic Architecture (27%) | Chapter 04~06 |
-| Part 3 | Domain 2: Tool Design & MCP (18%) | Chapter 07~08 |
-| Part 4 | Domain 3: Claude Code (20%) | Chapter 09~11 |
-| Part 5 | Domain 4: Prompt Engineering (20%) | Chapter 12~14 |
-| Part 6 | Domain 5: Context Management (15%) | Chapter 15~16 |
-| Part 7 | 실전 시나리오 | Chapter 17~22 |
-| Part 8 | 실전 문제 풀이 | Chapter 23~26 |
-| Part 9 | 시험 전략과 마무리 | Chapter 27~31, 마치며 |
-| Part 10 | 2026년 11월 업데이트 — 시험 정보·등록 절차·출제 포인트 | Chapter 33~38 |
-| 부록 | 용어사전, 치트시트, 코드 모음 | A~D |
+- Part 1 — 기초 — Claude와 AI 이해 — Chapter 01~03
+- Part 2 — Domain 1: Agentic Architecture (27%) — Chapter 04~06
+- Part 3 — Domain 2: Tool Design & MCP (18%) — Chapter 07~08
+- Part 4 — Domain 3: Claude Code (20%) — Chapter 09~11
+- Part 5 — Domain 4: Prompt Engineering (20%) — Chapter 12~14
+- Part 6 — Domain 5: Context Management (15%) — Chapter 15~16
+- Part 7 — 실전 시나리오 — Chapter 17~22
+- Part 8 — 실전 문제 풀이 — Chapter 23~26
+- Part 9 — 시험 전략과 마무리 — Chapter 27~31, 마치며
+- Part 10 — 2026년 11월 업데이트 — 시험 정보·등록 절차·출제 포인트 — Chapter 33~38
+- 부록 — 용어사전, 치트시트, 코드 모음 — A~D
 
 전체 목차는 [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)를 참고하세요.
 
----
-
-## 저자 및 연락처
+저자 및 연락처
 
 이 책은 Claude API, Agent SDK, Claude Code, MCP의 공식 문서와 시험 가이드를 분석하여, 초급자가 실무 수준까지 성장할 수 있도록 구성되었습니다.
 
-| 채널 | 링크 |
-|------|------|
-| 이메일 | [leemanrank@gmail.com](mailto:leemanrank@gmail.com) |
-| 인공지능 정보공유 단톡방 | [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai) |
+- 이메일 — [leemanrank@gmail.com](mailto:leemanrank@gmail.com)
+- 인공지능 정보공유 단톡방 — [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai)
 
----
-
-*이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33~38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.*
+이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33~38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.
