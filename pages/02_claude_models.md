@@ -9,11 +9,11 @@
 
 ### 최신 모델 비교표
 
-| 모델 | API ID | 컨텍스트 창 | 최대 출력 | 속도 | 가격 (입력/출력) |
+| 모델 | API ID | 컨텍스트 창 | 최대 출력 | 속도 | 가격 USD (입력/출력) |
 |------|--------|------------|----------|------|-----------------|
-| Claude Opus 04.6 | `claude-opus-4-6` | 1M tokens | 128k | 보통 | $5 / $25 (MTok) |
-| Claude Sonnet 04.6 | `claude-sonnet-4-6` | 1M tokens | 64k | 빠름 | $3 / $15 (MTok) |
-| Claude Haiku 04.5 | `claude-haiku-4-5-20251001` | 200k tokens | 64k | 가장 빠름 | $1 / $5 (MTok) |
+| Claude Opus 4.6 | `claude-opus-4-6` | 1M tokens | 128k | 보통 | 5 / 25 (MTok) |
+| Claude Sonnet 4.6 | `claude-sonnet-4-6` | 1M tokens | 64k | 빠름 | 3 / 15 (MTok) |
+| Claude Haiku 4.5 | `claude-haiku-4-5-20251001` | 200k tokens | 64k | 가장 빠름 | 1 / 5 (MTok) |
 
 > MTok = 100만 토큰 기준 가격
 
@@ -73,7 +73,7 @@ synthesizer = claude_sonnet_4_6  # 최종 보고서 생성
 
 ### 1M 토큰 컨텍스트의 의미
 
-Claude Opus/Sonnet 04.6의 1M 토큰 컨텍스트 창은 혁신적입니다:
+Claude Opus/Sonnet 4.6의 1M 토큰 컨텍스트 창은 혁신적입니다:
 
 | 활용 사례 | 필요 토큰 |
 |----------|----------|
