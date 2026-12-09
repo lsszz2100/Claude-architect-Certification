@@ -4,6 +4,25 @@
 
 초급자부터 합격까지 — 실무 중심으로 정리한 학습서
 
+## 이 책에서 얻는 것 세 줄
+
+- 6개 시나리오 중 4개가 출제되는 시험 구조를 기준으로 도메인별 개념을 정리합니다.
+- 에이전트 아키텍처, 도구 설계, MCP, 컨텍스트 관리, 평가와 운영을 실무 예시로 익힙니다.
+- 60문항 120분, 합격 720/1000에 맞춘 복습 순서와 확인 문제를 제공합니다.
+
+대상 독자: Claude Certified Architect – Foundations 취득을 준비하는 개발자와 솔루션 아키텍트.
+
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19518), 8,000원
+
+## 목차 미리보기
+
+- Part 1. 기초 — Claude와 AI 이해
+- Part 2. Domain 1 — Agentic Architecture
+- Part 3. Domain 2 — Tool Design & MCP
+- Part 4. Domain 3 — Context Management
+- Part 5. 실전 시나리오와 복습
+
+
 바로 시작하기
 
 이 책은 TOC.md(목차)를 통해 순서대로 읽도록 설계되어 있습니다.
