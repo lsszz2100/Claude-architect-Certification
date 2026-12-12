@@ -78,3 +78,15 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - 인공지능 정보공유 단톡방 — [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai)
 
 이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33~38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.
+
+함께 읽는 책
+
+AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본문을 무료로 읽을 수 있고, 전자책으로도 판매합니다.
+
+- [Claude 기초부터 고급까지 100](https://wikidocs.net/book/19729) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153839)
+- [GPT & Codex 기초부터 고급까지 100](https://wikidocs.net/book/20375) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153843)
+- [처음 시작하는 Gemini Omni](https://wikidocs.net/book/19471) — 9,000원 · [예스24](https://www.yes24.com/product/goods/203153770)
+- [n8n AI 자동화 가이드](https://wikidocs.net/book/19485) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153782)
+- [피클 초급자 자동화 프로젝트: 블로그 편](https://wikidocs.net/book/22343) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153790) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
+- [피클 초급자 자동화 프로젝트: 쇼츠 편](https://wikidocs.net/book/22358) — 6,000원 · [예스24](https://www.yes24.com/product/goods/203153793) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
+- [말로 만드는 안드로이드 앱: 구글 AI 스튜디오 바이브코딩](https://wikidocs.net/book/22421) — 6,000원
