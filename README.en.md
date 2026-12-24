@@ -2,6 +2,10 @@
 
 [한국어](README.md) · **English**
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/forks)
+[![WikiDocs](https://img.shields.io/badge/WikiDocs-read_free-3f51b5)](https://wikidocs.net/book/19518)
+
 ![Claude Certified Architect study guide cover](assets/cover.png)
 
 From first principles to a passing score — a practice-oriented study book
@@ -18,19 +22,35 @@ From first principles to a passing score — a practice-oriented study book
 
 **Ebook (PDF · EPUB):** [Buy page](https://wikidocs.net/buy/ebook/19518), ₩8,000
 
+## Quick Start
+
+1. **Read the book free** — open [WikiDocs book/19518](https://wikidocs.net/book/19518) and read Part 1 onward in order. The `pages/` folder in this repository holds the same text.
+2. **Follow the table of contents** — [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md) walks Chapters 01–16 through the five exam domains.
+3. **Drill before the exam** — Part 7 scenarios (Ch.17–22: 6 scenario walkthroughs), Part 8 sample solutions and a 50-question practice set (Ch.23–26), and the Appendix B cheat sheet.
+
+## Exam domain weights
+
+| Domain | Weight | Chapters |
+| --- | --- | --- |
+| Domain 1 — Agentic Architecture & Orchestration | 27% | 04–06 |
+| Domain 2 — Tool Design & MCP Integration | 18% | 07–08 |
+| Domain 3 — Claude Code Configuration & Workflows | 20% | 09–11 |
+| Domain 4 — Prompt Engineering & Structured Output | 20% | 12–14 |
+| Domain 5 — Context Management & Reliability | 15% | 15–16 |
+
 ## Table of contents preview
 
-- Part 1. Foundations — understanding Claude and AI
-- Part 2. Domain 1 — Agentic Architecture
-- Part 3. Domain 2 — Tool Design & MCP
-- Part 4. Domain 3 — Claude Code
-- Part 5. Domain 4 — Prompt Engineering
-- Part 6. Domain 5 — Context Management
-- Part 7. Exam scenarios
-- Part 8. Practice questions
-- Part 9. Exam strategy and wrap-up
-- Part 10. November 2026 update — exam information, registration, what is tested
-- Appendix — glossary, cheat sheet, code collection
+- Part 1. Foundations — understanding Claude and AI (Ch.01–03)
+- Part 2. Domain 1 — Agentic Architecture & Orchestration (Ch.04–06)
+- Part 3. Domain 2 — Tool Design & MCP Integration (Ch.07–08)
+- Part 4. Domain 3 — Claude Code Configuration & Workflows (Ch.09–11)
+- Part 5. Domain 4 — Prompt Engineering & Structured Output (Ch.12–14)
+- Part 6. Domain 5 — Context Management & Reliability (Ch.15–16)
+- Part 7. Exam scenarios (Ch.17–22)
+- Part 8. Practice questions (Ch.23–26)
+- Part 9. Exam strategy and wrap-up (Ch.27–31)
+- Part 10. November 2026 update — exam information, registration, what is tested (Ch.33–38)
+- Appendix A–D — glossary, cheat sheet, extra resources, code collection
 
 ## Start here
 
@@ -71,7 +91,7 @@ Now that AI has moved past being a tool and into an agent that thinks and acts, 
 - Part 8 — Practice questions — Chapters 23–26
 - Part 9 — Exam strategy and wrap-up — Chapters 27–31 and closing
 - Part 10 — November 2026 update: exam information, registration steps, what is tested — Chapters 33–38
-- Appendix — glossary, cheat sheet, code collection — A–D
+- Appendix — glossary, cheat sheet, extra resources, code collection — A–D
 
 See [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md) for the full table of contents.
 
@@ -95,3 +115,7 @@ Every book below can be read free on WikiDocs and is also sold as an ebook.
 - [Pickle Beginner Automation Project: Blog Edition](https://wikidocs.net/book/22343) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153790) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904033)
 - [Pickle Beginner Automation Project: Shorts Edition](https://wikidocs.net/book/22358) — ₩6,000 · [Yes24](https://www.yes24.com/product/goods/203153793) · [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013904050)
 - [Android Apps by Talking: Vibe Coding with Google AI Studio](https://wikidocs.net/book/22421) — ₩6,000
+
+---
+
+⭐ If this guide helps your prep, please **[star the repository](https://github.com/lsszz2100/Claude-architect-Certification)**. Found an error or have a suggestion? Open an [issue](https://github.com/lsszz2100/Claude-architect-Certification/issues).

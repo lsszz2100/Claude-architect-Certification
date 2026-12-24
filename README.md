@@ -2,6 +2,10 @@
 
 **한국어** · [English](README.en.md)
 
+[![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/forks)
+[![WikiDocs](https://img.shields.io/badge/WikiDocs-전체_본문_무료로_읽기-3f51b5)](https://wikidocs.net/book/19518)
+
 ![Claude Certified Architect 자격증 준비 가이드 표지](assets/cover.png)
 
 초급자부터 합격까지 — 실무 중심으로 정리한 학습서
@@ -14,15 +18,27 @@
 
 대상 독자: Claude Certified Architect – Foundations 취득을 준비하는 개발자와 솔루션 아키텍트.
 
-전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19518), 8,000원
+전자책(PDF·EPUB) 구매: [구매 페이지 열기](https://wikidocs.net/buy/ebook/19518), 8,000원 · 전체 본문 무료 읽기: [위키독스 19518](https://wikidocs.net/book/19518)
+
+## 바로 시작하기 (Quick Start)
+
+1. **무료로 본문 읽기** — [위키독스 book/19518](https://wikidocs.net/book/19518)에서 Part 1부터 순서대로 읽습니다. 이 저장소의 `pages/`와 같은 내용입니다.
+2. **목차 따라가기** — [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)의 Chapter 01~16으로 5개 도메인 개념을 익힙니다.
+3. **실전 점검** — Part 7 시나리오(Ch.17~22), Part 8 샘플 문제 해설과 연습 문제 50선(Ch.23~26), 부록 B 치트시트로 마무리합니다.
 
 ## 목차 미리보기
 
-- Part 1. 기초 — Claude와 AI 이해
-- Part 2. Domain 1 — Agentic Architecture
-- Part 3. Domain 2 — Tool Design & MCP
-- Part 4. Domain 3 — Context Management
-- Part 5. 실전 시나리오와 복습
+- Part 1. 기초 — Claude와 AI 이해 (Ch.01~03)
+- Part 2. Domain 1 — Agentic Architecture & Orchestration (27%, Ch.04~06)
+- Part 3. Domain 2 — Tool Design & MCP Integration (18%, Ch.07~08)
+- Part 4. Domain 3 — Claude Code Configuration & Workflows (20%, Ch.09~11)
+- Part 5. Domain 4 — Prompt Engineering & Structured Output (20%, Ch.12~14)
+- Part 6. Domain 5 — Context Management & Reliability (15%, Ch.15~16)
+- Part 7. 실전 시나리오 (Ch.17~22)
+- Part 8. 실전 문제 풀이 (Ch.23~26)
+- Part 9. 시험 전략과 마무리 (Ch.27~31, 마치며)
+- Part 10. 2026년 11월 업데이트 (Ch.33~38)
+- 부록 A~D. 용어 사전 · 치트시트 · 추가 학습 리소스 · 실습 코드 모음
 
 함께 읽는 책
 
@@ -38,7 +54,7 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 
 ---
 
-바로 시작하기
+## 바로 시작하기
 
 이 책은 TOC.md(목차)를 통해 순서대로 읽도록 설계되어 있습니다.
 
@@ -47,7 +63,7 @@ AI_Innovation_Studio가 함께 낸 책입니다. 모두 위키독스에서 본�
 또는 첫 페이지부터 읽기:
 [이 책을 읽는 방법 →](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/pages/00_how_to_read.md)
 
-이 책에 대하여
+## 이 책에 대하여
 
 이 책은 Claude Certified Architect – Foundations 자격증 취득을 목표로 하는 모든 분들을 위해 쓰여졌습니다.
 
@@ -55,7 +71,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 
 이 책은 단순히 시험을 통과하기 위한 암기 자료가 아닙니다. 실제 프로덕션 환경에서 Claude를 활용하는 방법, 멀티에이전트 시스템을 설계하는 원리, MCP를 통해 외부 세계와 연결하는 기술을 처음부터 차근차근 이해할 수 있도록 설계했습니다.
 
-시험 핵심 정보
+## 시험 핵심 정보
 
 - 자격증명 — Claude Certified Architect – Foundations
 - 문제 형식 — 객관식 + 복수 선택 (문항마다 몇 개를 고르는지 표시, 오답 감점 없음)
@@ -67,7 +83,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - 시나리오 수 — 6개 중 4개 랜덤 출제
 - 응시 등록 — [Anthropic Partner Academy CCAR-F 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) (Claude Partner Network 소속·회사 이메일 필요)
 
-책의 구성
+## 책의 구성
 
 - Part 1 — 기초 — Claude와 AI 이해 — Chapter 01~03
 - Part 2 — Domain 1: Agentic Architecture (27%) — Chapter 04~06
@@ -79,11 +95,11 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - Part 8 — 실전 문제 풀이 — Chapter 23~26
 - Part 9 — 시험 전략과 마무리 — Chapter 27~31, 마치며
 - Part 10 — 2026년 11월 업데이트 — 시험 정보·등록 절차·출제 포인트 — Chapter 33~38
-- 부록 — 용어사전, 치트시트, 코드 모음 — A~D
+- 부록 — 용어사전, 치트시트, 추가 학습 리소스, 코드 모음 — A~D
 
 전체 목차는 [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)를 참고하세요.
 
-저자 및 연락처
+## 저자 및 연락처
 
 이 책은 Claude API, Agent SDK, Claude Code, MCP의 공식 문서와 시험 가이드를 분석하여, 초급자가 실무 수준까지 성장할 수 있도록 구성되었습니다.
 
@@ -91,3 +107,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - 인공지능 정보공유 단톡방 — [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai)
 
 이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33~38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.
+
+---
+
+⭐ 이 가이드가 합격 준비에 도움이 되었다면 저장소에 **[Star](https://github.com/lsszz2100/Claude-architect-Certification)** 를 눌러 주세요. 오류 제보·제안은 [Issues](https://github.com/lsszz2100/Claude-architect-Certification/issues)로 남겨 주시면 확인하겠습니다.
