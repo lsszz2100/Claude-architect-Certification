@@ -37,7 +37,7 @@
 - Part 7. 실전 시나리오 (Ch.17–22)
 - Part 8. 실전 문제 풀이 (Ch.23–26)
 - Part 9. 시험 전략과 마무리 (Ch.27–31, 마치며)
-- Part 10. 2026년 11월 업데이트 (Ch.33–38)
+- Part 10. 2026년 11·12월 업데이트 (Ch.33–39)
 - 부록 A–D. 용어 사전 · 치트시트 · 추가 학습 리소스 · 실습 코드 모음
 
 함께 읽는 책
@@ -74,7 +74,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 ## 시험 핵심 정보
 
 - 자격증명 — Claude Certified Architect – Foundations
-- 문제 형식 — 객관식 + 복수 선택 (문항마다 몇 개를 고르는지 표시, 오답 감점 없음)
+- 문제 형식 — 시나리오 기반 객관식 단일 선택 (v1.2, 2026년 12월 시행 기준. 오답 감점 없음)
 - 합격 점수 — 720 / 1000 (scaled score)
 - 응시료 — 125달러 (파트너 등급별 최대 50% 할인)
 - 유효 기간 — 12개월
@@ -94,7 +94,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - Part 7 — 실전 시나리오 — Chapter 17–22
 - Part 8 — 실전 문제 풀이 — Chapter 23–26
 - Part 9 — 시험 전략과 마무리 — Chapter 27–31, 마치며
-- Part 10 — 2026년 11월 업데이트 — 시험 정보·등록 절차·출제 포인트 — Chapter 33–38
+- Part 10 — 2026년 11·12월 업데이트 — 시험 정보·등록 절차·출제 포인트·v1.2 개정 — Chapter 33–39
 - 부록 — 용어사전, 치트시트, 추가 학습 리소스, 코드 모음 — A–D
 
 전체 목차는 [TOC.md](https://github.com/lsszz2100/Claude-architect-Certification/blob/main/TOC.md)를 참고하세요.
@@ -106,7 +106,7 @@ AI가 단순한 도구를 넘어 생각하고 행동하는 에이전트로 진�
 - 이메일 — [leemanrank@gmail.com](mailto:leemanrank@gmail.com)
 - 인공지능 정보공유 단톡방 — [카카오톡 오픈채팅 참여하기](https://open.kakao.com/o/s4OEqBai)
 
-이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33–38에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.
+이 책은 Claude Certified Architect – Foundations Exam Guide v1.0(2026년 7월 시행)을 기반으로 쓰였고, 2026년 11월 v1.1 개정(등록·신원 확인·지원 절차 변경)을 Chapter 33–38에, 2026년 12월 10일 v1.2 개정(문항 형식, 과제 3.1·3.6·5.1 추가)을 Chapter 39에 반영했습니다. 수치는 응시 전에 [공식 인증 페이지](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification)의 최신 시험 가이드로 다시 확인하세요.
 
 ---
 

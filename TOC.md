@@ -104,13 +104,14 @@
 - [31. 최종 체크리스트](pages/31_final_checklist.md)
 - [99. 마치며](pages/32_conclusion.md)
 
-## Part 10: 2026년 11월 업데이트
+## Part 10: 2026년 11·12월 업데이트
 - [33. 2026년 11월 시험 정보 업데이트](pages/33_exam_update_2026_11.md)
 - [34. 등록과 예약 — 파트너 아카데미 SSO 절차](pages/34_registration_guide.md)
 - [35. 도메인별 최신 출제 포인트 (2026년 11월 기준)](pages/35_domain_focus_2026.md)
 - [36. 프롬프트 설계 템플릿 — Domain 3 집중](pages/36_prompt_design_templates.md)
 - [37. 60문항 120분 운영 전략](pages/37_exam_day_60q.md)
 - [38. 공식 문서 출처 총람](pages/38_official_sources.md)
+- [39. 2026년 12월 시험 가이드 v1.2 — 달라진 것](pages/39_exam_guide_v12_2026_12.md)
 
 ## 부록 (Appendix)
 - [부록 A. 핵심 용어 사전](pages/A1_glossary.md)
