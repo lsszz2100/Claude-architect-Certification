@@ -5,10 +5,13 @@
 [![GitHub stars](https://img.shields.io/github/stars/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/lsszz2100/Claude-architect-Certification?style=social)](https://github.com/lsszz2100/Claude-architect-Certification/forks)
 [![WikiDocs](https://img.shields.io/badge/WikiDocs-전체_본문_무료로_읽기-3f51b5)](https://wikidocs.net/book/19518)
+[![Listed in awesome-claude-code-toolkit](https://img.shields.io/badge/awesome--claude--code--toolkit-Resources-6b4fbb)](https://github.com/rohitg00/awesome-claude-code-toolkit)
 
 ![Claude Certified Architect 자격증 준비 가이드 표지](assets/cover.png)
 
 초급자부터 합격까지 — 실무 중심으로 정리한 학습서
+
+[rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)의 **Resources**에 등재되었습니다.
 
 ## 이 책에서 얻는 것 세 줄
 
